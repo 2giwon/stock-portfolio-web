@@ -651,6 +651,37 @@ a:focus-visible, button:focus-visible {
 .board-meta dfn { font-style: normal; opacity: 0.6; }
 .board-meta b { font-weight: 600; font-variant-numeric: tabular-nums; }
 
+/* ── 비트코인 실시간 칸 — 브라우저가 직접 받아 온다 (2026-12-04) ── */
+.live-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.live-cell {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  padding: 0.85rem 0.9rem;
+  min-width: 0;
+}
+.live-cell p { margin: 0; }
+.live-key { font-size: 0.8rem; font-weight: 600; color: var(--ink-2); margin-bottom: 0.35rem !important; }
+.live-big { font-size: 1.6rem; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; color: var(--ink); }
+.live-sub { font-size: 0.82rem; color: var(--ink-2); margin-top: 0.2rem !important; font-variant-numeric: tabular-nums; }
+.live-val { display: inline-block; }
+.live-val.is-loading {
+  color: transparent;
+  background: var(--rule-soft);
+  border-radius: 3px;
+  animation: live-pulse 1.2s ease-in-out infinite;
+}
+.live-val.is-failed { color: var(--bad); font-size: 0.85rem; font-weight: 600; }
+.live-note { font-size: 0.8rem; color: var(--ink-2); margin: 0.8rem 0 0; line-height: 1.6; }
+@keyframes live-pulse { 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { .live-val.is-loading { animation: none; } }
+@media (max-width: 40rem) {
+  .live-grid { grid-template-columns: 1fr; }
+}
+
 @media (min-width: 40rem) {
   .board-head { margin-left: -2rem; margin-right: -2rem; padding: 2.6rem 2rem 1.8rem; }
   .board-title { font-size: 3.4rem; }

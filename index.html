@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap">
-<link rel="stylesheet" href="assets/style-dashboard-4471b3b966.css">
+<link rel="stylesheet" href="assets/style-dashboard-92331ab718.css">
 </head>
 <body>
 <div class="wrap">
@@ -49,6 +49,180 @@
   <span class="holding-delta">+2.68%</span>
   <span class="holding-note">로켓랩 3일 60.13달러(+2.68%). 2일 새 매도 신고는 회계 책임자의 주식 보상 655주(약 3만7,000달러)다. 🟡로 돌아가는 조건 세 가지는 새 소식이 없다</span>
 </div>
+</section>
+
+<section class="station live-btc" id="live-btc">
+<h2>비트코인 실시간 (참고 지표, 판정 근거 아님)</h2>
+<div class="live-grid">
+  <div class="live-cell">
+    <p class="live-key">가격</p>
+    <p class="live-big"><span class="live-val is-loading" data-live="price" style="min-width:9ch">받는 중</span></p>
+    <p class="live-sub"><span class="live-val is-loading" data-live="change" style="min-width:8ch">받는 중</span></p>
+    <p class="live-sub"><span class="live-val is-loading" data-live="price-at" style="min-width:8ch">받는 중</span></p>
+  </div>
+  <div class="live-cell">
+    <p class="live-key">MVRV Z-Score 확정</p>
+    <p class="live-big"><span class="live-val is-loading" data-live="conf-z" style="min-width:4ch">받는 중</span></p>
+    <p class="live-sub">MVRV <span class="live-val is-loading" data-live="conf-mvrv" style="min-width:4ch">받는 중</span></p>
+    <p class="live-sub"><span class="live-val is-loading" data-live="conf-at" style="min-width:12ch">받는 중</span></p>
+  </div>
+  <div class="live-cell">
+    <p class="live-key">MVRV Z-Score 지금 추정</p>
+    <p class="live-big"><span class="live-val is-loading" data-live="est-z" style="min-width:4ch">받는 중</span></p>
+    <p class="live-sub">MVRV <span class="live-val is-loading" data-live="est-mvrv" style="min-width:4ch">받는 중</span></p>
+    <p class="live-sub"><span class="live-val is-loading" data-live="est" style="min-width:12ch">받는 중</span></p>
+  </div>
+</div>
+<p class="live-note">MVRV Z-Score = (시가총액 − 실현 시가총액) ÷ 처음부터 그날까지 시가총액의 표준편차. 실현 시가총액은 비트코인을 들고 있는 사람 전체의 평균 매입가에 가깝다. 흔히 0 아래는 과거 바닥 근처, 7 위는 과거 꼭대기 근처로 읽지만 꼭대기 값은 사이클마다 낮아졌다(2017년 10.09, 2021년 7.15, 2024년 3.35). 가격: 코인게코(안 되면 코인베이스) 30초마다. 확정 값: 코인메트릭스 무료 자료로 계산. 브라우저가 직접 받아 오므로 이 칸만 실시간이고 나머지 대시보드는 스윕 기준이다.</p>
+<noscript><p class="live-note">이 칸은 자바스크립트가 켜져 있어야 보여요.</p></noscript>
+<script data-live-script="btc">(function () {
+  function parseCoinMetrics(json) {
+  const rows = json && Array.isArray(json.data) ? json.data : [];
+  const out = [];
+  for (const r of rows) {
+    const mc = Number(r.CapMrktCurUSD);
+    const mvrv = Number(r.CapMVRVCur);
+    if (!r.time || !Number.isFinite(mc) || !Number.isFinite(mvrv) || mvrv <= 0 || mc <= 0) continue;
+    const s = Number(r.SplyCur);
+    out.push({
+      t: String(r.time).slice(0, 10),
+      mc,
+      mvrv,
+      supply: r.SplyCur != null && Number.isFinite(s) ? s : null,
+    });
+  }
+  return out;
+}
+  function zScoreSeries(points) {
+  const series = [];
+  let sum = 0;
+  let sumSq = 0;
+  let last = null;
+  for (let i = 0; i < points.length; i++) {
+    const p = points[i];
+    sum += p.mc;
+    sumSq += p.mc * p.mc;
+    const n = i + 1;
+    const mean = sum / n;
+    const sd = Math.sqrt(Math.max(sumSq / n - mean * mean, 0));
+    const rc = p.mc / p.mvrv;
+    const z = sd > 0 ? (p.mc - rc) / sd : 0;
+    series.push({ t: p.t, z, mvrv: p.mvrv, rc });
+    last = { t: p.t, mc: p.mc, rc, mvrv: p.mvrv, z, sd, supply: p.supply ?? null };
+  }
+  return { series, last };
+}
+  function liveEstimate(last, price) {
+  if (!last || !Number.isFinite(price) || price <= 0) return null;
+  const { rc, sd, supply } = last;
+  if (!Number.isFinite(rc) || rc <= 0 || !Number.isFinite(sd) || sd <= 0) return null;
+  if (!Number.isFinite(supply) || supply <= 0) return null;
+  const mc = price * supply;
+  return { mc, mvrv: mc / rc, z: (mc - rc) / sd };
+}
+  function zoneOf(z) {
+  if (!Number.isFinite(z)) return '';
+  if (z < 0) return '0 아래';
+  if (z < 2) return '0~2';
+  if (z < 7) return '2~7';
+  return '7 위';
+}
+  var S = {"price":"https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true","priceFallback":"https://api.coinbase.com/v2/prices/BTC-USD/spot","coinMetrics":"https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=CapMVRVCur,CapMrktCurUSD,SplyCur&frequency=1d&page_size=10000&start_time=2010-07-18"};
+  var root = document.getElementById('live-btc');
+  if (!root) return;
+  function el(k) { return root.querySelector('[data-live="' + k + '"]'); }
+  function put(k, text, state) {
+    var n = el(k); if (!n) return;
+    n.textContent = text;
+    n.classList.remove('is-loading', 'is-failed');
+    if (state) n.classList.add(state);
+  }
+  // 응답이 끝나지 않는 요청이 갱신을 멈추지 않게 시간 제한을 둔다
+  function fetchT(url, ms) {
+    if (typeof AbortController === 'undefined') return fetch(url);
+    var c = new AbortController();
+    var t = setTimeout(function () { c.abort(); }, ms);
+    return fetch(url, { signal: c.signal }).then(
+      function (r) { clearTimeout(t); return r; },
+      function (e) { clearTimeout(t); throw e; });
+  }
+  function usd(v) { return v.toLocaleString('en-US', { maximumFractionDigits: 0 }) + '달러'; }
+  function pct(v) { return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + '%'; }
+  function hm(d) { return d.toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit', second: '2-digit' }); }
+  var last = null, lastPrice = null, priceAt = null, priceFailed = false, inflight = false;
+
+  function estFail(msg) {
+    put('est-z', '없음', 'is-failed'); put('est-mvrv', '없음', 'is-failed'); put('est', msg, 'is-failed');
+  }
+  function showEstimate() {
+    if (last === null) return;
+    if (last === false) { estFail('확정 값을 받지 못해 계산하지 못했어요'); return; }
+    if (lastPrice === null) { if (priceFailed) estFail('가격을 받지 못해 계산하지 못했어요'); return; }
+    var e = liveEstimate(last, lastPrice);
+    if (!e) { estFail('계산에 필요한 값이 없어요'); return; }
+    put('est-z', e.z.toFixed(2));
+    put('est-mvrv', e.mvrv.toFixed(3));
+    put('est', '구간 ' + zoneOf(e.z) + ' (확정 실현 시가총액에 지금 가격을 넣은 추정)');
+  }
+
+  function loadPrice() {
+    // 앞 요청이 아직 안 끝났으면 건너뛴다 — 늦게 온 옛 가격이 새 가격을 덮지 않게
+    if (inflight) return;
+    inflight = true;
+    fetchT(S.price, 15000).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) {
+        var p = j && j.bitcoin && j.bitcoin.usd;
+        if (!(p > 0)) throw new Error('empty');
+        return { p: p, ch: j.bitcoin.usd_24h_change };
+      })
+      .catch(function () {
+        return fetchT(S.priceFallback, 15000).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .then(function (j) { var p = Number(j && j.data && j.data.amount); if (!(p > 0)) throw new Error('empty'); return { p: p, ch: null }; });
+      })
+      .then(function (x) {
+        lastPrice = x.p; priceAt = new Date(); priceFailed = false;
+        put('price', usd(x.p));
+        put('change', typeof x.ch === 'number' ? '24시간 ' + pct(x.ch) : '24시간 등락률 없음 (예비 시세)');
+        put('price-at', hm(priceAt) + ' 기준');
+        showEstimate();
+      })
+      .catch(function () {
+        if (lastPrice === null) {
+          priceFailed = true;
+          put('price', '시세를 받지 못했어요', 'is-failed'); put('change', ''); put('price-at', '30초 뒤 다시 시도해요');
+          showEstimate();
+        }
+        else put('price-at', hm(priceAt) + ' 기준 (최근 갱신 실패, 다시 시도 중)', 'is-failed');
+      })
+      .then(function () { inflight = false; });
+  }
+
+  function loadConfirmed() {
+    var pts = [];
+    function page(url) {
+      return fetchT(url, 30000).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .then(function (j) { pts = pts.concat(parseCoinMetrics(j)); return j.next_page_url ? page(j.next_page_url) : pts; });
+    }
+    page(S.coinMetrics).then(function (p) {
+      var out = zScoreSeries(p);
+      if (!out.last) { last = false; put('conf-z', '자료 없음'); put('conf-mvrv', '자료 없음'); put('conf-at', ''); showEstimate(); return; }
+      last = out.last;
+      put('conf-z', last.z.toFixed(2));
+      put('conf-mvrv', last.mvrv.toFixed(3));
+      put('conf-at', last.t + ' 확정 (코인메트릭스, 하루 한 번)');
+      showEstimate();
+    }).catch(function () {
+      last = false;
+      put('conf-z', '받지 못했어요', 'is-failed'); put('conf-mvrv', '받지 못했어요', 'is-failed');
+      put('conf-at', '코인메트릭스 자료를 받지 못했어요. 새로고침하면 다시 시도해요');
+      showEstimate();
+    });
+  }
+
+  loadConfirmed();
+  loadPrice();
+  setInterval(loadPrice, 30000);
+})();</script>
 </section>
 
 <section class="station">
