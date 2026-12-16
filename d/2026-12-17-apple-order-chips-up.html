@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>애플 주문 85억 달러, 반도체 지수 +5.99% — 2026년 12월 17일 포트폴리오 관측 기록</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&family=Nanum+Gothic:wght@400;700;800&family=Nanum+Gothic+Coding:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/json" id="doc-meta">{"category":"analysis"}</script>
+<style data-layer="story">
+:root {
+  --page-bg: #2fbf4a;
+  --paper: #f3fbf1;
+  --ink: #0b2412;
+  --soft: #3e5a45;
+  --line: #bcd9bf;
+  --up: #13702f;
+  --down: #b3261e;
+  --display: 'Song Myung', 'Nanum Gothic', serif;
+  --receipt: #fffef6;
+  --mint: #9dff9f;
+  --coral: #ff9d8f;
+}
+* { box-sizing: border-box; }
+html { background: var(--page-bg); }
+body { margin: 0; background: var(--page-bg); color: var(--ink); font-family: 'Nanum Gothic', sans-serif; font-size: 16px; line-height: 1.78; word-break: keep-all; overflow-wrap: break-word; }
+.frame { max-width: 880px; margin: 0 auto; padding: 20px 14px 72px; }
+.top .when { font-size: 13px; font-weight: 700; margin: 0 0 8px; }
+.top .when a { color: var(--ink); }
+.top h1 { font-family: var(--display); font-weight: 400; font-size: clamp(38px, 10.5vw, 88px); line-height: 1.04; letter-spacing: -0.005em; margin: 0 0 20px; }
+.slip { background: var(--receipt); color: #111; font-family: 'Nanum Gothic Coding', monospace; max-width: 430px; margin: 0 0 0 auto; padding: 18px 18px 20px; transform: rotate(-1.2deg); box-shadow: 6px 8px 0 var(--ink); }
+.slip .head { font-weight: 700; border-bottom: 2px dashed #111; padding-bottom: 6px; margin: 0 0 8px; }
+.slip dl { display: grid; grid-template-columns: auto 1fr; gap: 1px 12px; margin: 0; font-size: 14px; }
+.slip dd { margin: 0; text-align: right; }
+.slip .sum { font-size: clamp(30px, 9.6vw, 44px); font-weight: 700; text-align: right; margin: 12px 0 2px; line-height: 1.1; border-top: 2px dashed #111; padding-top: 10px; }
+.slip .src { font-size: 12px; margin: 4px 0 0; text-align: right; }
+.tiles { margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.tiles div { background: var(--ink); color: #fff; padding: 10px 9px 12px; font-size: 13.5px; line-height: 1.45; }
+.tiles b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(22px, 6.6vw, 34px); margin-top: 4px; }
+.tiles .rise b { color: var(--mint); }
+.tiles .fall b { color: var(--coral); }
+.top .lede { background: var(--ink); color: #eaf7ec; margin: 8px 0 0; padding: 14px 14px 16px; font-size: 16px; border-top: 4px solid var(--mint); }
+.sheet { background: var(--paper); margin-top: 26px; padding: 4px 16px 24px; }
+.sheet h2 { font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.22; margin: 30px 0 12px; }
+.sheet h2.co { display: flex; align-items: center; gap: 10px; }
+.sheet h2.co svg { height: 30px; width: auto; flex: none; }
+.sheet a { color: #0b5e8a; }
+.lines { margin: 0; padding: 0; list-style: none; }
+.lines li { display: grid; grid-template-columns: 6.2em 1fr; column-gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--soft); }
+.lines li > span { font-weight: 800; font-size: 14px; color: var(--soft); }
+.lines li > p { margin: 0; }
+.judge { margin: 14px 0 4px; padding: 12px 14px; background: #ffffff; outline: 2px solid var(--ink); outline-offset: -2px; }
+.signal-box { overflow-x: auto; }
+.signals { width: 100%; border-collapse: collapse; font-size: 15px; background: #fff; }
+.signals th { text-align: left; font-weight: 800; font-size: 13.5px; background: var(--page-bg); color: var(--ink); padding: 7px 8px; white-space: nowrap; }
+.signals td { padding: 10px 8px; border-bottom: 2px solid var(--paper); vertical-align: top; }
+.signals td:nth-child(-n+3) { white-space: nowrap; font-weight: 800; }
+.heat { font-size: 14px; color: var(--soft); margin: 10px 0 0; }
+.others { counter-reset: n; margin: 0; padding: 0; list-style: none; }
+.others li { border-top: 3px solid var(--ink); padding: 10px 0 12px; }
+.others li > strong { display: block; font-size: 17px; line-height: 1.4; margin: 0 0 3px; }
+.others li > p { margin: 0; font-size: 15.5px; }
+.cal { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.cal li { background: #fff; padding: 8px 12px; border-left: 8px solid var(--page-bg); }
+.cal b { margin-right: 8px; }
+@media (min-width: 760px) {
+  .top .head-row { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px; align-items: end; }
+  .slip { margin: 0; }
+}
+</style>
+<style data-layer="gauges">
+[data-layer="gauges"] { margin-top: 48px; }
+[data-layer="gauges"] section.card { margin: 26px 0; background: var(--paper); color: var(--ink); padding: 18px 16px; }
+[data-layer="gauges"] h2 { font-family: var(--display); font-weight: 400; font-size: 24px; line-height: 1.3; margin: 0 0 12px; }
+[data-layer="gauges"] h3 { font-size: 15px; margin: 16px 0 6px; color: var(--soft); }
+[data-layer="gauges"] p { margin: 8px 0; }
+[data-layer="gauges"] a { color: #0b5e8a; }
+[data-layer="gauges"] table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+[data-layer="gauges"] th, [data-layer="gauges"] td { border-bottom: 1px solid var(--line); padding: 7px 6px; text-align: left; vertical-align: top; }
+[data-layer="gauges"] th { font-size: 13px; color: var(--soft); font-weight: 700; }
+[data-layer="gauges"] td.n { white-space: nowrap; }
+[data-layer="gauges"] td.d { color: var(--down); white-space: nowrap; font-weight: 700; }
+[data-layer="gauges"] td.u { color: var(--up); white-space: nowrap; font-weight: 700; }
+[data-layer="gauges"] .wide { overflow-x: auto; }
+[data-layer="gauges"] .fg { display: grid; grid-template-columns: minmax(0, 320px) 1fr; gap: 18px; align-items: center; }
+[data-layer="gauges"] .fg svg, [data-layer="gauges"] svg.fgline { width: 100%; height: auto; display: block; }
+[data-layer="gauges"] svg.fgline { margin: 6px 0 4px; }
+[data-layer="gauges"] ul { padding-left: 20px; }
+[data-layer="gauges"] li { margin: 4px 0; }
+[data-layer="gauges"] ul.cps { list-style: none; padding-left: 0; }
+[data-layer="gauges"] ul.cps li { padding: 5px 0; border-bottom: 1px dotted var(--line); font-size: 14.5px; }
+[data-layer="gauges"] ul.src li { font-size: 13.5px; overflow-wrap: anywhere; }
+[data-layer="gauges"] .note { font-size: 13px; color: var(--soft); }
+@media (max-width: 640px) {
+  [data-layer="gauges"] .fg { grid-template-columns: 1fr; }
+  [data-layer="gauges"] table.stack thead { display: none; }
+  [data-layer="gauges"] table.stack tr { display: block; border-bottom: 2px solid var(--line); padding: 6px 0; }
+  [data-layer="gauges"] table.stack td { display: block; border: 0; padding: 2px 4px; }
+}
+</style>
+</head>
+<body>
+<div class="frame">
+
+<div data-layer="story">
+<header class="top">
+  <p class="when" data-omit><a href="../index.html">대시보드</a> / 12월 17일 목요일 아침. 마지막 거래일은 한국과 미국 모두 12월 16일 수요일</p>
+  <div class="head-row">
+    <h1>애플 주문 85억 달러, 반도체 지수 +5.99%</h1>
+    <div class="slip" data-omit>
+      <p class="head">주문 내용 (16일 발표)</p>
+      <dl>
+        <dt>사는 회사</dt><dd>애플</dd>
+        <dt>파는 회사</dt><dd>마이크론</dd>
+        <dt>물건</dt><dd>미국에서 만든 메모리</dd>
+        <dt>쓰는 곳</dt><dd>애플이 직접 만드는 5G 통신 칩</dd>
+        <dt>공장</dt><dd>버지니아주 매너서스</dd>
+        <dt>생산</dt><dd>2028년부터 2030년 넘어서까지</dd>
+      </dl>
+      <p class="sum">8,500,000,000달러</p>
+      <p class="src">로이터, CNBC 보도</p>
+    </div>
+  </div>
+  <div class="tiles" data-omit>
+    <div class="rise">SK하이닉스 미국 예탁 증서<b>+9.27%</b></div>
+    <div class="rise">IREN<b>+3.80%</b></div>
+    <div class="fall">로켓랩<b>−5.66%</b></div>
+  </div>
+  <blockquote class="lede" data-summary>미국 16일, 마이크론이 애플과 85억 달러 메모리 공급 계약을 발표했고, 같은 날 중국 정부는 트럼프 대통령이 시진핑 주석과의 만찬에서 칩 수출에 "협력"하겠다고 말했다고 밝혔다. 필라델피아 반도체 지수는 +5.99%, SK하이닉스 미국 예탁 증서는 +9.27%, IREN은 12.29달러(+3.80%)로 올랐다. 로켓랩은 이리듐 인수 최종 승인 다음 날 53.79달러(−5.66%)로 내렸다. 서울에서는 SK하이닉스가 1,176,000원(+1.82%)으로 끝났고 외국인은 아홉 거래일째 순매도했다. 세 종목 판정은 그대로다.</blockquote>
+</header>
+
+<main class="sheet">
+<section>
+<h2>애플이 마이크론에 낸 주문</h2>
+<ul class="lines">
+<li><span>계약</span><p>마이크론과 애플이 미국에서 만든 메모리 칩 85억 달러 공급 계약을 발표했다. 애플이 직접 만드는 5G 통신 칩에 들어가는 메모리이고, 버지니아주 매너서스 공장에서 2028년부터 2030년 넘어서까지 만든다(로이터, CNBC).</p></li>
+<li><span>주가</span><p>마이크론 801.79달러(+7.87%), 샌디스크 92.01달러(+11.87%). 생산은 2028년에 시작하므로 이 계약이 가까운 분기 매출에 들어가지는 않는다.</p></li>
+<li><span>같은 날</span><p>블룸버그는 중국 정부 발표를 인용해 트럼프 대통령이 시진핑 주석과의 만찬에서 칩 수출에 "협력"하겠다고 말했다고 보도했다. 어떤 칩인지는 발표에 없다. 엔비디아는 123.28달러(+3.41%), AMD +9.30%, 브로드컴 +3.07%다.</p></li>
+<li><span>지수</span><p>필라델피아 반도체 지수 9,369.93(+5.99%). 서울경제는 12월 3일 이후 처음으로 미국 3대 지수가 모두 올랐다고 썼다.</p></li>
+<li><span>내일</span><p>마이크론 회계연도 1분기 실적은 미국 시각 17일 장 마감 뒤, 한국 시각 18일 아침이다. 회사는 이번 분기 총이익률 안내 86.25%가 2027 회계연도에서 가장 낮을 것이라고 했다.</p></li>
+</ul>
+</section>
+
+<section>
+<h2 class="co"><svg viewBox="0 0 28.452518 15.028476" aria-hidden="true" focusable="false"><g transform="translate(-17.523744,-115.61671)"><g fill="#e31837"><path d="m 20.156528,125.50815 c -0.472722,-0.22119 -0.860778,-0.3997 -0.860778,-0.76059 0,-0.27622 0.221192,-0.47695 0.657225,-0.47695 0.160514,0 0.291747,0.019 0.427567,0.0437 0.07091,0.0123 0.146403,0.0226 0.208844,0.0226 0.381353,0 0.596548,-0.22719 0.739775,-0.65864 l 0.05891,-0.17603 c -0.06103,-0.0247 -0.683683,-0.29845 -1.495425,-0.29845 -1.291872,0 -1.973791,0.82867 -1.973439,1.68804 0,0.43356 0.13582,0.74789 0.348545,0.99554 0.273755,0.31785 0.663928,0.52599 1.029053,0.70449 0.532341,0.26106 1.012472,0.45403 1.012472,0.84103 3.53e-4,0.3436 -0.354542,0.53869 -0.829028,0.53869 -0.650169,0 -1.218142,-0.37113 -1.290461,-0.41593 l -0.533753,1.00013 c 0.09455,0.054 0.782108,0.49001 1.913467,0.49001 1.205441,-7.1e-4 2.11843,-0.6918 2.11843,-1.75543 0,-1.05798 -0.845961,-1.45027 -1.531408,-1.78223"/><path d="m 24.871861,126.00197 2.186517,-2.68111 h -1.557867 l -1.744133,2.31387 h -0.02611 v -2.31387 h -1.284464 l 7.06e-4,5.67972 h 0.0762 c 0.555272,0 1.216025,-0.25717 1.216025,-1.18427 v -1.30422 h 0.02611 l 1.778,2.41758 h 1.63442 z"/><path d="m 27.131227,117.23664 c -0.452261,0.0854 -1.122539,0.49601 -1.120069,1.22167 0.0014,0.65899 0.540455,1.05869 0.542219,1.92193 0.0025,0.64982 -0.3556,1.08762 -0.74295,1.32997 0.156633,-0.0138 0.328083,-0.0229 0.516467,-0.0233 0.395816,-10e-4 0.634294,0.0367 0.649111,0.0392 l 2.028472,-2.4892 c -0.563386,-0.84349 -1.221317,-1.49789 -1.87325,-2.00025"/><path d="m 28.835143,123.95875 c 0.255764,-0.39758 0.287867,-1.03117 0.309386,-1.67605 0.02434,-0.60219 0.149578,-1.05516 0.95497,-1.05798 0.178152,-3.5e-4 0.348191,0.024 0.655813,0.0233 1.179689,-0.005 1.949803,-0.41134 2.428875,-0.67804 -0.978605,-0.62407 -2.407355,-1.26154 -4.179711,-1.33315 -0.115711,0.32597 -1.013883,2.82363 -1.081969,3.02542 0.01023,0.012 0.167569,0.18803 0.364067,0.53199 0.289983,0.47237 0.445558,0.87242 0.548569,1.16452"/></g><g fill="#f58025"><path d="m 24.550904,121.91874 c -0.102658,3.5e-4 -0.153811,-0.0677 -0.167569,-0.18591 -0.01305,-0.11713 -0.5207,-4.75862 -0.595842,-5.461 -0.01094,-0.10266 -0.03634,-0.29105 -0.03669,-0.35807 -3.53e-4,-0.10795 0.0702,-0.1644 0.153106,-0.16475 0.240241,-0.001 1.550458,0.30586 2.940402,1.28058 -0.400755,0.11254 -1.125008,0.52917 -1.121833,1.39171 0.0028,0.76377 0.549275,1.18392 0.552097,1.9498 0.0046,1.24566 -1.427339,1.54693 -1.723672,1.54764"/><path d="m 28.95163,124.29001 c 0.02187,0.0579 0.04233,0.10654 0.06315,0.14041 0.0321,0.054 0.07338,0.0787 0.124884,0.0787 0.0321,-3.5e-4 0.07161,-0.0113 0.115711,-0.031 0.106891,-0.0494 4.342694,-2.02106 4.981575,-2.31563 0.09243,-0.0444 0.268463,-0.12312 0.325966,-0.15699 0.05997,-0.0342 0.08749,-0.084 0.08749,-0.13476 -3.53e-4,-0.0286 -0.0085,-0.0572 -0.02469,-0.0833 -0.08008,-0.12911 -0.489656,-0.56409 -1.17475,-1.03928 -0.543984,0.29951 -1.393473,0.76271 -2.657122,0.76765 -0.309739,7e-4 -0.379589,-0.0201 -0.591256,-0.0194 -0.616656,0.002 -0.770819,0.266 -0.793397,0.80681 -0.0035,0.1023 -0.0056,0.23953 -0.01164,0.39052 -0.0194,0.48331 -0.07655,1.15006 -0.445911,1.59632"/><path d="m 35.569424,129.07745 c -0.470253,1.27106 -1.075972,1.43545 -1.595614,1.43545 -0.367242,0 -0.637117,-0.13123 -0.665339,-0.14569 l 0.196145,-0.59479 c 0.01552,0.008 0.214136,0.11501 0.434975,0.11501 0.41275,0 0.671689,-0.22931 0.900641,-0.94756 0,0 -1.402997,-3.054 -1.419577,-3.0921 0.02575,-0.008 0.193675,-0.0593 0.385233,-0.0593 0.454025,0 0.554214,0.28364 0.670983,0.56692 0.09878,0.23777 0.74542,1.79705 0.74542,1.79705 h 0.02152 l 0.748947,-2.3047 h 0.776817 z"/><path d="m 45.843971,128.92466 -1.08585,-1.57762 1.063272,-1.54411 h -0.916516 l -0.740128,1.13206 c -0.19932,-0.31291 -0.38735,-0.60819 -0.445559,-0.69991 -0.148166,-0.22754 -0.281516,-0.4572 -0.61983,-0.45049 -0.0448,0.001 -0.09207,0.005 -0.142875,0.0155 -0.188736,0.0346 -0.344311,0.11571 -0.367947,0.1277 0.01199,0.0191 0.5207,0.74013 1.007533,1.44145 l -1.069622,1.5554 h 0.915458 l 0.743656,-1.13594 0.743655,1.13594 z"/><path d="m 37.400376,126.86169 v 2.06798 h 0.776464 v -2.14947 c 0.04233,-0.0388 0.318558,-0.30233 0.624417,-0.30233 0.399344,0 0.606425,0.28928 0.606425,0.66604 v 1.78576 h 0.775758 v -1.98014 c 0,-0.9398 -0.723547,-1.14794 -1.127125,-1.14794 -0.485422,0 -0.830792,0.30586 -0.93345,0.40746 -0.03316,-0.12594 -0.180975,-0.33902 -0.519995,-0.33902 -0.119591,0 -0.275872,0.0353 -0.290336,0.0392 0.02364,0.11677 0.08784,0.3937 0.08784,0.9525"/><path d="m 41.914697,124.91241 c 0,0.25647 -0.213783,0.46426 -0.478719,0.46426 -0.264584,0 -0.478367,-0.20779 -0.478367,-0.46426 0,-0.25753 0.213783,-0.46637 0.478367,-0.46637 0.264936,0 0.478719,0.20884 0.478719,0.46637"/><path d="m 41.820581,128.92526 h -0.76977 v -3.0794 h 0.76977 z"/><path d="m 30.94232,126.20146 c 0.05433,-0.0455 0.450144,-0.4131 1.000831,-0.4131 0.602544,0 1.047044,0.31432 1.047044,1.0802 v 2.06128 h -0.804333 v -1.84079 c 0,-0.33902 -0.186973,-0.60184 -0.540809,-0.60184 -0.33655,0 -0.621947,0.26564 -0.702733,0.33232 v 2.11031 h -0.798689 v -4.70147 h 0.169333 c 0.382764,0 0.629356,0.27835 0.629356,0.64912 z"/></g></g></svg>SK하이닉스</h2>
+<ul class="lines">
+<li><span>서울 종가</span><p><span data-price="hynix" data-currency="KRW" data-delta="1.82">1,176,000</span>원(+1.82%). 15일은 1,155,000원이었다. 삼성전자는 174,000원(+1.34%)이다.</p></li>
+<li><span>코스피</span><p>5,039.69(+0.59%). 장 초반 4,883.31(−2.53%)로 시작해 낙폭을 줄이고 올라서 끝났다(헤럴드경제).</p></li>
+<li><span>외국인</span><p>유가증권시장에서 9,413억원 순매도(보도마다 9,413억~9,418억원). 아홉 거래일 연속이다. 15일까지 여덟 거래일 합계 10조5,510억원에 더하면 약 11조4,923억원이다(이 문서에서 더한 값). SK하이닉스 외국인 순매도는 29만7,162주(네이버 증권 일별 자료). 개인은 1,980억원 순매도, 기관은 2,160억원 순매수였다.</p></li>
+<li><span>자사주 매입</span><p>SK하이닉스 자사주 매입을 포함한 기타법인과 기관 매수가 지수를 받쳤고, 자사주 매입은 16~17일 중 끝날 예정이라고 보도됐다(헤럴드경제). 매입을 끝냈다는 회사 공시는 이 문서를 쓸 때 확인하지 못했다.</p></li>
+<li><span>미국 밤</span><p>미국 예탁 증서 128.35달러(+9.27%). 서울 장이 끝난 뒤 마이크론과 애플 계약이 나왔다. 무기한 선물 xyz:SKHX 펀딩비(상승에 건 쪽과 하락에 건 쪽이 주고받는 수수료)는 1년 환산 −332.8%에서 +5.8%로 0 근처까지 돌아왔다(참고 지표).</p></li>
+</ul>
+<div class="judge"><b>판단(참고용).</b> 🟢 유지. 판정 근거는 3분기 실적(영업이익 83.3조원)과 2027~2028년 장기 공급 계약이다. 마이크론과 애플의 여러 해 계약은 메모리 수요가 몇 년 단위로 묶이고 있다는 같은 방향의 소식이다. 서울에서는 외국인 매도가 아홉 거래일째 이어졌고 자사주 매입이 곧 끝난다. 18일 아침 마이크론 실적이 다음 숫자다.</div>
+</section>
+
+<section>
+<h2 class="co"><svg viewBox="0 0 787 277" aria-hidden="true" focusable="false"><path d="M411.31 276.91H509.8L460.56 232.8L411.31 276.91ZM719.41 276.91H786.12L681.65 183.08H714.92C729.945 183.064 744.35 177.088 754.974 166.464C765.598 155.84 771.574 141.435 771.59 126.41V56.67C771.574 41.6451 765.598 27.24 754.974 16.6158C744.35 5.99156 729.945 0.0158826 714.92 0L411.26 0L460.58 44.35H714.92C718.186 44.3553 721.316 45.655 723.625 47.9643C725.935 50.2736 727.234 53.4042 727.24 56.67V126.41C727.237 129.677 725.938 132.809 723.628 135.119C721.318 137.429 718.186 138.727 714.92 138.73H565.65L719.41 276.91Z" fill="#130C0E"/><path d="M0 138.72L425.92 168.66C457.01 170.85 487.5 159.9 509.33 138.72C487.2 117.72 457.07 107.07 426.42 109.19L0 138.72Z" fill="#E42727"/></svg>로켓랩</h2>
+<ul class="lines">
+<li><span>종가</span><p><span data-price="rklb" data-currency="USD" data-delta="-5.66">53.79</span>달러(−5.66%). 장중 가장 낮은 값은 50.52달러였다(CNBC 시세). 이리듐은 48.46달러(+0.77%)다.</p></li>
+<li><span>이리듐 인수</span><p>미국 연방통신위원회 승인으로 필요한 규제 승인을 모두 받았고, 회사는 17일쯤 거래를 마칠 것으로 예상한다(회사 8-K). 인수 가격은 이리듐 주당 54달러이고 절반은 현금, 절반은 로켓랩 주식이다(보도).</p></li>
+<li><span>돈 마련</span><p>로켓랩은 9월 15일 주식을 시장에서 나눠 파는 방식으로 19억4,400만 달러를 모아 현금 부분을 마련했고, 인수 계약 때 잡아 둔 36억 달러 단기 대출은 끝냈다(회사 보도자료). 인수가 끝나면 이리듐의 기존 대출(약 17억8천만 달러)을 로켓랩이 보증한다.</p></li>
+<li><span>내린 이유</span><p>회사 발표가 아니라 기사들의 해석이다. 투자자가 규제보다 인수 대금을 어떻게 갚을지와 주식이 더 늘어날지를 본다는 기사, 주가가 여전히 뉴트론에 달려 있다는 기사가 나왔다. 같은 날 록히드 마틴 −1.69%, AST 스페이스모바일 +0.17%였다.</p></li>
+<li><span>뉴트론</span><p>첫 발사를 미루게 만든 1단 탱크 윗부분(돔)을 새로 만들어 12월 3일 검사를 통과했고, 지금 탱크 세 부분을 맞추는 중이다(멜러리 정리, 회사 X 게시물을 옮김). 탱크 압력 시험과 첫 발사 날짜는 아직 없다.</p></li>
+</ul>
+<div class="judge"><b>판단(참고용).</b> 🔴 유지. 10월 15일 하향 근거는 뉴트론 첫 발사가 2027년으로 미뤄진 것이다. 돔 검사 통과는 앞으로 나아간 소식이지만, 1단 탱크 압력 시험과 첫 발사 날짜가 나와야 판정을 다시 본다. 이리듐 인수 마감은 우주 시스템 쪽 매출을 키우는 소식이고 하향 근거와는 다른 문제다.</div>
+</section>
+
+<section>
+<h2 class="co"><svg viewBox="0 0 153 80" aria-hidden="true" focusable="false"><path d="M152.67 0H113.274C113.166 0 113.057 0.0181468 112.953 0.0544403L0.217278 39.9456C0.0860059 39.9909 0 40.118 0 40.2541V79.6688C0 79.8503 0.149379 80 0.330444 80H39.5491C39.7755 80 40.0018 79.9592 40.2146 79.8866L152.783 40.0544C152.914 40.0091 153 39.882 153 39.7459V0.331178C153 0.149711 152.851 0 152.67 0Z" fill="#71DA80"/><g fill="#0B344F"><path d="M87.2778 44.3009V22.0621C87.2778 21.8897 87.3819 21.749 87.554 21.749H99.3051C99.4771 21.749 99.6174 21.8897 99.6174 22.0621V25.7685C99.6174 25.9409 99.4771 26.0816 99.3051 26.0816H91.8407V30.7907H97.6483C97.8203 30.7907 97.9245 30.9313 97.9245 31.1037V34.8782C97.9245 35.0506 97.8203 35.1912 97.6483 35.1912H91.8407V40.2814H99.3051C99.4771 40.2814 99.6174 40.422 99.6174 40.5944V44.3009C99.6174 44.4733 99.4771 44.6139 99.3051 44.6139H87.554C87.3819 44.6139 87.2778 44.4733 87.2778 44.3009Z"/><path d="M132.567 9.45473H136.541C136.713 9.45473 136.853 9.59537 136.853 9.76776V32.0066C136.853 32.179 136.713 32.3197 136.541 32.3197H132.703C132.562 32.3197 132.426 32.2516 132.39 32.1473L127.343 20.7511V32.0112C127.343 32.1835 127.203 32.3242 127.031 32.3242H123.093C122.921 32.3242 122.816 32.1835 122.816 32.0112V9.76776C122.816 9.59537 122.921 9.45473 123.093 9.45473H127.171C127.311 9.45473 127.379 9.55908 127.411 9.62713L132.25 20.8146V9.76323C132.25 9.59083 132.39 9.4502 132.562 9.4502L132.567 9.45473Z"/><path d="M60.4352 48.6794L64.4005 57.3717C64.5046 57.5759 64.3643 57.7846 64.1606 57.7846H59.9373C59.8015 57.7846 59.7336 57.7165 59.6973 57.6122L55.9357 49.437H54.1839V57.4761C54.1839 57.6485 54.0481 57.7846 53.8761 57.7846H49.9289C49.7931 57.7846 49.689 57.6485 49.689 57.4761V35.2372C49.689 35.0648 49.7931 34.9287 49.9289 34.9287H57.0674C60.8788 34.9287 63.1783 37.0972 63.1783 41.1213V43.1038C63.1783 44.3061 62.9746 45.4448 62.5627 46.3022C62.0829 47.3003 61.3948 48.2394 60.4352 48.684V48.6794ZM58.6834 42.1466C58.6834 39.7376 57.7916 39.4972 55.1843 39.4972H54.1884V44.9276H55.1843C57.348 44.9276 58.6155 44.8913 58.6834 42.2101V42.1466Z"/><path d="M27.1599 52.1636C27.3319 52.1636 27.4722 52.023 27.4722 51.8506V48.1441C27.4722 47.9717 27.3319 47.8311 27.1599 47.8311H14.1956C14.0236 47.8311 13.8833 47.9717 13.8833 48.1441V51.8506C13.8833 52.023 14.0236 52.1636 14.1956 52.1636H18.4688V66.368H14.1956C14.0236 66.368 13.8833 66.5086 13.8833 66.681V70.3875C13.8833 70.5599 14.0236 70.7005 14.1956 70.7005H27.1599C27.3319 70.7005 27.4722 70.5599 27.4722 70.3875V66.681C27.4722 66.5086 27.3319 66.368 27.1599 66.368H22.9954V52.1636H27.1599Z"/></g></svg>IREN</h2>
+<ul class="lines">
+<li><span>종가</span><p><span data-price="iren" data-currency="USD" data-delta="3.80">12.29</span>달러(+3.80%). 장중에는 11.26달러까지 내려갔다가 12.73달러까지 올랐다(CNBC 시세). 14일 장중 11.07달러보다는 높았다.</p></li>
+<li><span>같은 업종</span><p>코어위브 +14.35%, 테라울프 +9.23%, 네비우스 +9.15%, 어플라이드 디지털 +6.08%, 사이퍼 +4.94%. 칩 회사와 함께 칩 임대 회사도 올랐다. 네비우스는 베어드가 2027년 자금 조달 걱정을 이유로 목표 주가를 200달러에서 110달러로 낮춘 날에도 올랐다(24/7 월스트리트 기사 제목).</p></li>
+<li><span>텍사스 심사</span><p>스위트워터 결과를 회사가 발표하지 않았다. 증권거래위원회 공시 목록의 마지막 서류는 12월 1일 주주총회 결과(8-K)다. 18일 새벽(한국 시각) 텍사스 공공전력위원회 회의가 있다.</p></li>
+<li><span>비트코인</span><p>44,117.62달러(−2.78%), 코인베이스 −4.13%. 15일에 이어 이틀째 비트코인과 IREN이 반대로 움직였다.</p></li>
+</ul>
+<div class="judge"><b>판단(참고용).</b> 🟡 유지. 11월 6일 하향 근거(40억 달러 목표 1월로 연기, 60억 달러 조달 미정)는 그대로다. 🟢 복귀 조건은 1월 31일 가동 확인이다. 16일 상승은 업종 전체가 함께 오른 것이고 IREN만의 새 소식은 없다.</div>
+</section>
+
+<section>
+<h2>신호등 요약</h2>
+<div class="signal-box">
+<table class="signals">
+<thead><tr><th>종목</th><th>신호등</th><th>변화</th><th>한 줄</th></tr></thead>
+<tbody>
+<tr data-signal="hynix"><td data-name>SK하이닉스</td><td data-light>🟢</td><td data-change>유지</td><td data-note>서울 <strong>1,176,000원(+1.82%)</strong>, 미국 예탁 증서 +9.27%. 마이크론과 애플의 여러 해 메모리 계약이 나왔다. 외국인은 아홉 거래일째 순매도</td></tr>
+<tr data-signal="iren"><td data-name>IREN</td><td data-light>🟡</td><td data-change>유지</td><td data-note><strong>12.29달러(+3.80%)</strong>. 칩 임대 업종이 함께 올랐다. 텍사스 심사 결과 발표는 아직 없다</td></tr>
+<tr data-signal="rklb"><td data-name>RKLB</td><td data-light>🔴</td><td data-change>유지</td><td data-note><strong>53.79달러(−5.66%)</strong>. 이리듐 인수는 17일쯤 마감 예정. 하향 근거(뉴트론 첫 발사 2027년 연기)는 그대로</td></tr>
+</tbody>
+</table>
+</div>
+<p class="heat">포트폴리오 전체: SK하이닉스와 IREN은 둘 다 인공지능 설비투자에 묶여 있어 16일에 함께 올랐다. 로켓랩은 정부 예산과 위성 주문 쪽이라 이 날 반도체 소식과 따로 움직였다.</p>
+</section>
+
+<section>
+<h2>16일 밤 미국에서 있었던 다른 일</h2>
+<ol class="others">
+<li><strong>S&amp;P 500 6,974.08(+1.17%), 나스닥 종합지수 +1.48%, 다우 +0.43%</strong><p>미국 주가 변동성 지수는 23.77로 내려왔다. 10년 국채 수익률은 4.903%다.</p></li>
+<li><strong>브렌트유 86.50달러(+4.00%)</strong><p>서부 텍사스유는 78.81달러다. 이 날 유가가 오른 이유를 다룬 기사는 찾지 못했다.</p></li>
+<li><strong>엔비디아 결제 기한</strong><p>멜러리가 정리한 내용이다. 엔비디아 분기 보고서(12월 9일)에 투자등급 고객에게 90일에서 1년까지 결제 기한을 늘려 줬다는 문장이 있고, 받을 돈(매출채권)은 1월 말 385억 달러에서 10월 말 810억 달러로 늘었다고 적었다. 보고서 원문은 이 문서에서 직접 확인하지 못했다(블로거 분석).</p></li>
+<li><strong>12월 미국 기업 경기 조사 51.3</strong><p>S&amp;P 글로벌 12월 종합 구매관리자지수 속보치가 11월 53.7에서 51.3으로 내려 9개월 중 가장 낮았다고 멜러리가 정리했다. 50보다 높으면 경기가 넓어지는 쪽이다. 원래 발표는 이 문서에서 확인하지 못했다(블로거 분석).</p></li>
+</ol>
+</section>
+
+<section>
+<h2>남은 일정</h2>
+<ul class="cal">
+<li><b>17일</b>로켓랩 이리듐 인수 마감 예정(회사 발표). 러트닉 상무장관 상원 은행위원회 비공개 증언(신문 보도)</li>
+<li><b>18일 새벽</b>텍사스 공공전력위원회 회의(미국 시각 17일)</li>
+<li><b>18일 아침</b>마이크론 회계연도 1분기 실적(미국 시각 17일 장 마감 뒤)</li>
+<li><b>18일</b>미국 상장 한국 주식 상장지수펀드(EWY) 분배금 지급. 일본은행 금리 결정</li>
+<li><b>21일</b>한국 12월 1~20일 수출(관세청)</li>
+<li><b>23일</b>미국 11월 개인소비지출 물가(멜러리 정리)</li>
+</ul>
+</section>
+</main>
+</div>
+
+<div data-layer="gauges">
+<section class="card" data-gauge="us-daily">
+<h2>16일 미국 하루 등락률</h2>
+<div class="wide">
+<table>
+<thead><tr><th>종목</th><th>무엇</th><th>16일 종가</th><th>하루</th><th>15일 종가</th></tr></thead>
+<tbody>
+<tr><td>코어위브</td><td>인공지능 칩 임대</td><td class="n">47.16달러</td><td class="u">+14.35%</td><td class="n">41.24달러</td></tr>
+<tr><td>샌디스크</td><td>메모리</td><td class="n">92.01달러</td><td class="u">+11.87%</td><td class="n">82.25달러</td></tr>
+<tr><td>AMD</td><td>인공지능 칩</td><td class="n">454.45달러</td><td class="u">+9.30%</td><td class="n">415.79달러</td></tr>
+<tr><td>SK하이닉스 미국 예탁 증서</td><td>메모리</td><td class="n">128.35달러</td><td class="u">+9.27%</td><td class="n">117.46달러</td></tr>
+<tr><td>테라울프</td><td>데이터센터</td><td class="n">10.06달러</td><td class="u">+9.23%</td><td class="n">9.21달러</td></tr>
+<tr><td>네비우스</td><td>인공지능 칩 임대</td><td class="n">93.40달러</td><td class="u">+9.15%</td><td class="n">85.57달러</td></tr>
+<tr><td>마이크론</td><td>메모리</td><td class="n">801.79달러</td><td class="u">+7.87%</td><td class="n">743.26달러</td></tr>
+<tr><td>어플라이드 디지털</td><td>데이터센터</td><td class="n">11.00달러</td><td class="u">+6.08%</td><td class="n">10.37달러</td></tr>
+<tr><td>필라델피아 반도체 지수</td><td>지수</td><td class="n">9,369.93</td><td class="u">+5.99%</td><td class="n">8,840.19</td></tr>
+<tr><td>사이퍼</td><td>데이터센터</td><td class="n">6.59달러</td><td class="u">+4.94%</td><td class="n">6.28달러</td></tr>
+<tr><td>IREN</td><td>우리 종목</td><td class="n">12.29달러</td><td class="u">+3.80%</td><td class="n">11.84달러</td></tr>
+<tr><td>오라클</td><td>오픈AI에 데이터센터를 빌려주는 회사</td><td class="n">112.42달러</td><td class="u">+3.79%</td><td class="n">108.32달러</td></tr>
+<tr><td>엔비디아</td><td>인공지능 칩</td><td class="n">123.28달러</td><td class="u">+3.41%</td><td class="n">119.22달러</td></tr>
+<tr><td>브로드컴</td><td>인공지능 칩</td><td class="n">360.68달러</td><td class="u">+3.07%</td><td class="n">349.95달러</td></tr>
+<tr><td>앤트로픽</td><td>인공지능 회사</td><td class="n">131.40달러</td><td class="u">+1.69%</td><td class="n">129.22달러</td></tr>
+<tr><td>이리듐</td><td>위성 통신, 로켓랩이 인수 중</td><td class="n">48.46달러</td><td class="u">+0.77%</td><td class="n">48.09달러</td></tr>
+<tr><td>AST 스페이스모바일</td><td>위성 통신</td><td class="n">23.02달러</td><td class="u">+0.17%</td><td class="n">22.98달러</td></tr>
+<tr><td>록히드 마틴</td><td>방산</td><td class="n">578.30달러</td><td class="d">−1.69%</td><td class="n">588.22달러</td></tr>
+<tr><td>코인베이스</td><td>암호화폐 거래소</td><td class="n">86.57달러</td><td class="d">−4.13%</td><td class="n">90.30달러</td></tr>
+<tr><td>로켓랩</td><td>우리 종목</td><td class="n">53.79달러</td><td class="d">−5.66%</td><td class="n">57.02달러</td></tr>
+</tbody>
+</table>
+</div>
+<p>16일 값은 CNBC 시세의 정규장 마감 값이고 15일 종가는 CNBC 직전 종가다. 15일 값은 16일 문서와 같다.</p>
+</section>
+
+<section class="card" data-gauge="seven-days">
+<h2>최근 일곱 거래일 하루 등락률</h2>
+<div class="wide">
+<table>
+<thead><tr><th>종목</th><th>8일</th><th>9일</th><th>10일</th><th>11일</th><th>14일</th><th>15일</th><th>16일</th></tr></thead>
+<tbody>
+<tr><td>SK하이닉스 (서울)</td><td class="u">+2.92%</td><td class="d">−3.23%</td><td class="u">+3.17%</td><td class="d">−8.12%</td><td class="u">+2.23%</td><td class="d">−3.02%</td><td class="u">+1.82%</td></tr>
+<tr><td>코스피</td><td class="u">+2.00%</td><td class="d">−1.27%</td><td class="u">+1.71%</td><td class="d">−5.36%</td><td class="u">+1.32%</td><td class="d">−2.36%</td><td class="u">+0.59%</td></tr>
+<tr><td>IREN (미국)</td><td class="u">+0.60%</td><td class="u">+7.12%</td><td class="d">−3.92%</td><td class="d">−12.23%</td><td class="d">−4.31%</td><td class="u">+2.60%</td><td class="u">+3.80%</td></tr>
+<tr><td>로켓랩 (미국)</td><td class="u">+4.86%</td><td class="u">+1.65%</td><td class="d">−2.43%</td><td class="d">−1.46%</td><td class="u">+1.93%</td><td class="u">+0.18%</td><td class="d">−5.66%</td></tr>
+</tbody>
+</table>
+</div>
+<p>IREN 종가는 8일부터 13.35, 14.30, 13.74, 12.06, 11.54, 11.84, 12.29달러다. 로켓랩 종가는 57.14, 58.08, 56.67, 55.84, 56.92, 57.02, 53.79달러다. SK하이닉스 서울 종가는 1,270,000, 1,229,000, 1,268,000, 1,165,000, 1,191,000, 1,155,000, 1,176,000원이고, 코스피는 14일 5,131.24, 15일 5,010.04, 16일 5,039.69다.</p>
+</section>
+
+<section class="card" data-gauge="market">
+<h2>16일 시장 숫자</h2>
+<div class="wide">
+<table>
+<thead><tr><th>항목</th><th>값</th><th>변화</th><th>비교 값</th></tr></thead>
+<tbody>
+<tr><td>SK하이닉스 서울</td><td class="n">1,176,000원</td><td class="u">+1.82%</td><td class="n">15일 1,155,000원</td></tr>
+<tr><td>삼성전자 서울</td><td class="n">174,000원</td><td class="u">+1.34%</td><td class="n">15일 171,700원</td></tr>
+<tr><td>코스피</td><td class="n">5,039.69</td><td class="u">+0.59%</td><td class="n">15일 5,010.04, 16일 시가 4,883.31</td></tr>
+<tr><td>코스닥</td><td class="n">732.52</td><td class="d">−1.08%</td><td class="n">15일 740.52</td></tr>
+<tr><td>S&amp;P 500</td><td class="n">6,974.08</td><td class="u">+1.17%</td><td class="n">15일 6,893.46</td></tr>
+<tr><td>나스닥 종합지수</td><td class="n">23,448.50</td><td class="u">+1.48%</td><td class="n">15일 23,106.43</td></tr>
+<tr><td>다우</td><td class="n">47,916.42</td><td class="u">+0.43%</td><td class="n">15일 47,713.51</td></tr>
+<tr><td>미국 주가 변동성 지수</td><td class="n">23.77</td><td class="n">내려옴</td><td class="n">15일 25.40</td></tr>
+<tr><td>미국 10년 국채 수익률</td><td class="n">4.903%</td><td class="n">올라감</td><td class="n">CNBC 직전 값 4.895%</td></tr>
+<tr><td>미국 2년 국채 수익률</td><td class="n">4.711%</td><td class="n">거의 같음</td><td class="n">CNBC 직전 값 4.713%</td></tr>
+<tr><td>브렌트유 2월물</td><td class="n">86.50달러</td><td class="u">+4.00%</td><td class="n">CNBC 직전 값 83.17달러</td></tr>
+<tr><td>서부 텍사스유</td><td class="n">78.81달러</td><td class="n">+0.60%</td><td class="n">CNBC 직전 값 78.34달러</td></tr>
+<tr><td>비트코인</td><td class="n">44,117.62달러</td><td class="d">−2.78%</td><td class="n">CNBC 시세</td></tr>
+<tr><td>달러 지수</td><td class="n">106.59</td><td class="n">+0.82%</td><td class="n">CNBC 직전 값 105.72</td></tr>
+<tr><td>원달러 환율</td><td class="n">1,354.60원</td><td class="n">없음</td><td class="n">한국 시각 17일 아침 CNBC 시세</td></tr>
+</tbody>
+</table>
+</div>
+<p>한국 종가는 네이버 증권 기본 시세(한국거래소 종가)와 보도가 같다. 미국 지수, 변동성 지수, 국채, 원유, 비트코인, 환율은 CNBC 시세다. 16일 문서는 15일 10년 국채 수익률을 4.839%, 2년 국채 수익률을 4.681%, 브렌트유를 83.36달러, 서부 텍사스유를 76.09달러로 적었는데 지금 CNBC 직전 값은 4.895%, 4.713%, 83.17달러, 78.34달러다. 조회 시각이 달라 생긴 차이로 보인다.</p>
+</section>
+
+<section class="card" data-gauge="fed">
+<h2>연준이 금리를 내리려면 (16일 기준)</h2>
+<p><strong>연준 공식 문서에는 "이 숫자가 되면 내린다"는 조건이 없다.</strong> 12월 9일 성명은 "오늘의 정책 결정은 물가가 제때 2% 목표로 돌아오도록 돕는다"고 썼다. 아래 조건은 연준 성명과 위원 전망표, 위원 발언에서 읽어 낸 것이다.</p>
+<div class="wide">
+<table class="stack">
+<thead><tr><th>조건</th><th>어디서 나왔나</th><th>지금 값</th><th>충족</th></tr></thead>
+<tbody>
+<tr><td>① 금리 인상이 먼저 끝나야 한다</td><td>12월 위원 전망표 2027년 말 중간값 4.6%(지금 구간 가운데 4.125%보다 0.5%포인트 높음, 두 번 더 인상). 15일 윌리엄스 뉴욕 연방준비은행 총재 "내년에 약간의 추가 긴축이 적절할 것"</td><td>1월 인상 가능성 약 83%(멜러리 16일 아침 시황, 출처 확인 못함). 11일 시카고상품거래소 자료 71.2%(보도). 다음 결정은 1월 27일(미국 시각)</td><td>충족하지 못함</td></tr>
+<tr><td>② 물가가 2% 쪽으로 분명히 내려와야 한다</td><td>12월 전망표에서 금리 중간값이 처음 내려가는 해는 2028년(4.1%)이고, 그해 근원 개인소비지출 물가 전망은 2.3%</td><td>11월 소비자물가 1년 전보다 3.7%, 근원 2.9%. 11월 생산자물가 한 달 −0.1%(1년 5.7%), 근원 +0.4%(예상 +0.2%, 1년 4.9%). 다음은 23일 개인소비지출 물가, 1월 13일 소비자물가</td><td>충족하지 못함</td></tr>
+<tr><td>③ 일자리가 눈에 띄게 약해져야 한다</td><td>12월 전망표의 실업률은 2026년 4.1%, 2027~2029년 4.2%</td><td>11월 일자리 −6,000개, 실업률 4.0%. 다음은 1월 8일</td><td>일부 (일자리 수는 약해졌고 실업률은 아님)</td></tr>
+<tr><td>④ 에너지 가격이 내려와야 한다</td><td>옥스퍼드 이코노믹스는 높은 에너지 가격이 식품과 근원 물가로 번진다고 봄(분석 기관 의견)</td><td>브렌트유 2월물 86.50달러(16일 +4.00%, 9일 90.06달러보다 4.0% 낮음)</td><td>일부 (16일 다시 오름)</td></tr>
+</tbody>
+</table>
+</div>
+<p>16일 문서와 달라진 것은 ④의 브렌트유다. 15일 83달러대에서 16일 86.50달러로 올라 9일보다 낮은 폭이 7.4%에서 4.0%로 줄었다. 다른 조건은 새 숫자가 없다. 다음 확인 날짜는 23일 개인소비지출 물가, 12월 30일(미국 시각) 이번 회의 회의록, 1월 8일 고용, 1월 13일 소비자물가, 1월 27일 다음 결정이다.</p>
+<h3>연준 위원들의 금리 전망 (12월 9일과 9월 16일 위원 전망표, 중간값)</h3>
+<svg class="fgline" viewBox="0 0 600 190" role="img" aria-label="연준 위원 금리 전망 중간값, 12월과 9월 비교">
+  <g stroke="#bcd9bf" stroke-width="1">
+    <line x1="50" y1="20" x2="580" y2="20"/><line x1="50" y1="51.6" x2="580" y2="51.6"/><line x1="50" y1="83.2" x2="580" y2="83.2"/><line x1="50" y1="114.7" x2="580" y2="114.7"/><line x1="50" y1="140" x2="580" y2="140"/>
+  </g>
+  <line x1="50" y1="68.9" x2="580" y2="68.9" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <g font-family="Nanum Gothic, sans-serif" font-size="11" fill="#3e5a45">
+    <text x="8" y="24">4.9%</text><text x="8" y="55.6">4.4%</text><text x="8" y="87.2">3.9%</text><text x="8" y="118.7">3.4%</text><text x="8" y="144">3.0%</text>
+    <text x="78" y="160">2026</text><text x="188" y="160">2027</text><text x="298" y="160">2028</text><text x="408" y="160">2029</text><text x="514" y="160">장기</text>
+  </g>
+  <text x="440" y="64" font-family="Nanum Gothic, sans-serif" font-size="11" fill="#b3261e">지금 4.125%</text>
+  <polyline fill="none" stroke="#7fa886" stroke-width="2" stroke-dasharray="3 3" points="95,70.5 205,70.5 315,83.2 425,102.1 535,127.4"/>
+  <polyline fill="none" stroke="#0b2412" stroke-width="3" stroke-linejoin="round" points="95,70.5 205,38.9 315,70.5 425,102.1 535,114.7"/>
+  <g fill="#0b2412"><circle cx="95" cy="70.5" r="4"/><circle cx="205" cy="38.9" r="4"/><circle cx="315" cy="70.5" r="4"/><circle cx="425" cy="102.1" r="4"/><circle cx="535" cy="114.7" r="4"/></g>
+  <g font-family="Nanum Gothic, sans-serif" font-size="11" fill="#0b2412"><text x="83" y="60">4.1</text><text x="193" y="30">4.6</text><text x="303" y="60">4.1</text><text x="413" y="94">3.6</text><text x="523" y="106">3.4</text></g>
+  <g font-family="Nanum Gothic, sans-serif" font-size="11"><text x="60" y="182" fill="#0b2412">━ 12월 전망</text><text x="170" y="182" fill="#4f7a57">┅ 9월 전망</text></g>
+</svg>
+<div class="wide">
+<table>
+<thead><tr><th>항목 (중간값)</th><th>2026</th><th>2027</th><th>2028</th><th>2029</th><th>장기</th></tr></thead>
+<tbody>
+<tr><td>기준금리 (12월 전망)</td><td class="n">4.1%</td><td class="n">4.6%</td><td class="n">4.1%</td><td class="n">3.6%</td><td class="n">3.4%</td></tr>
+<tr><td>기준금리 (9월 전망)</td><td class="n">4.1%</td><td class="n">4.1%</td><td class="n">3.9%</td><td class="n">3.6%</td><td class="n">3.2%</td></tr>
+<tr><td>기준금리 전망 범위 (12월, 위원 18명 가운데 가장 낮은 값과 높은 값)</td><td class="n">4.1%</td><td class="n">3.6~4.9%</td><td class="n">3.6~4.9%</td><td class="n">3.1~4.1%</td><td class="n">3.0~4.0%</td></tr>
+<tr><td>개인소비지출 물가 (12월 전망)</td><td class="n">3.7%</td><td class="n">2.4%</td><td class="n">2.2%</td><td class="n">2.0%</td><td class="n">2.0%</td></tr>
+<tr><td>근원 개인소비지출 물가 (12월 전망)</td><td class="n">3.3%</td><td class="n">2.7%</td><td class="n">2.3%</td><td class="n">2.0%</td><td class="n">없음</td></tr>
+<tr><td>실업률 (12월 전망)</td><td class="n">4.1%</td><td class="n">4.2%</td><td class="n">4.2%</td><td class="n">4.2%</td><td class="n">4.2%</td></tr>
+<tr><td>실질 경제성장률 (12월 전망)</td><td class="n">2.9%</td><td class="n">2.5%</td><td class="n">2.2%</td><td class="n">2.3%</td><td class="n">2.2%</td></tr>
+</tbody>
+</table>
+</div>
+<p>기준금리 전망은 그해 말 목표 구간의 가운데 값이다. 2026년 말 4.1%는 지금 구간(4.00~4.25%)의 가운데 값 4.125%이고, 2027년 말 4.6%는 0.25%포인트씩 두 번 더 올린 4.50~4.75%의 가운데 값이다.</p>
+<p class="note">위원 전망표는 연방준비제도 공식 자료(12월 9일, 9월 16일)에서 옮겼다. 위원마다 자기가 맞다고 보는 금리 경로를 적은 것이라 약속이 아니다. 참고 지표로만 쓰고 신호등 판정 근거로는 쓰지 않는다.</p>
+</section>
+
+<section class="card" data-gauge="fear-greed">
+<h2>CNN 공포 탐욕 지수 (12월 16일 미국 장 마감 뒤 잰 값)</h2>
+<div class="fg">
+<svg viewBox="0 0 320 200" role="img" aria-label="공포 탐욕 지수 계기판, 현재 22.6">
+  <path d="M30.0,150.0 A130,130 0 0 1 68.1,58.1 L100.6,90.6 A84,84 0 0 0 76.0,150.0 Z" fill="#b3261e"/>
+  <path d="M68.1,58.1 A130,130 0 0 1 139.7,21.6 L146.9,67.0 A84,84 0 0 0 100.6,90.6 Z" fill="#e08a5a"/>
+  <path d="M139.7,21.6 A130,130 0 0 1 180.3,21.6 L173.1,67.0 A84,84 0 0 0 146.9,67.0 Z" fill="#bcd9bf"/>
+  <path d="M180.3,21.6 A130,130 0 0 1 251.9,58.1 L219.4,90.6 A84,84 0 0 0 173.1,67.0 Z" fill="#8fcf8a"/>
+  <path d="M251.9,58.1 A130,130 0 0 1 290.0,150.0 L244.0,150.0 A84,84 0 0 0 219.4,90.6 Z" fill="#13702f"/>
+  <g font-family="Nanum Gothic, sans-serif" font-size="11" fill="#3e5a45" text-anchor="middle">
+    <text x="18" y="164">0</text><text x="56" y="44">25</text><text x="160" y="8">50</text><text x="264" y="44">75</text><text x="302" y="164">100</text>
+  </g>
+  <line x1="160" y1="150" x2="67.6" y2="70.3" stroke="#0b2412" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="160" cy="150" r="9" fill="#0b2412"/>
+  <text x="160" y="194" text-anchor="middle" font-family="Song Myung, serif" font-size="32" fill="#0b2412">22.6</text>
+</svg>
+<div class="wide">
+<table>
+<thead><tr><th>시점</th><th>값</th><th>구간</th></tr></thead>
+<tbody>
+<tr><td>지금 (16일 미국 장 마감 뒤 잰 값)</td><td class="n">22.6</td><td>극단적 공포</td></tr>
+<tr><td>직전 마감</td><td class="n">22.1</td><td>극단적 공포</td></tr>
+<tr><td>1주 전</td><td class="n">27.9</td><td>공포</td></tr>
+<tr><td>1달 전</td><td class="n">31.1</td><td>공포</td></tr>
+<tr><td>1년 전</td><td class="n">46.4</td><td>중립</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<p class="note">구간: 0~25 극단적 공포, 25~45 공포, 45~55 중립, 55~75 탐욕, 75~100 극단적 탐욕. 0에 가까울수록 시장 참가자가 겁을 먹은 상태다.</p>
+<p>일별 기록은 11일 27.8, 14일 25.8, 15일 24.0, 16일 22.6이다. 16일 문서는 15일 값을 22.1로 적었는데 지금 일별 기록에는 24.0으로 남아 있고, 직전 마감 값은 22.1이다. 일별 기록은 하루 중 한 시점에 잰 값이라 직전 마감 값과 다를 수 있다. 반도체 지수가 6% 가까이 오른 날에도 지수는 25 아래에 머물렀다.</p>
+<h3>10월 6일 S&amp;P 500 최고치 이후 일별 기록</h3>
+<svg class="fgline" viewBox="0 0 600 170" role="img" aria-label="공포 탐욕 지수 10월 6일부터 12월 16일까지">
+  <rect x="34" y="112.0" width="556" height="34.0" fill="#b3261e" opacity=".14"/>
+  <g stroke="#bcd9bf" stroke-width="1">
+    <line x1="34" y1="10" x2="590" y2="10"/><line x1="34" y1="78" x2="590" y2="78"/><line x1="34" y1="146" x2="590" y2="146"/>
+  </g>
+  <g font-family="Nanum Gothic, sans-serif" font-size="11" fill="#3e5a45">
+    <text x="4" y="14">100</text><text x="10" y="82">50</text><text x="10" y="116">25</text><text x="16" y="150">0</text>
+    <text x="34" y="164">10/6</text><text x="110" y="164">10/16</text><text x="263" y="164">11/5</text><text x="556" y="164">12/16</text>
+  </g>
+  <polyline fill="none" stroke="#0b2412" stroke-width="2.5" stroke-linejoin="round" points="34.0,82.0 44.9,85.2 55.8,92.7 66.7,86.8 77.6,84.5 88.5,84.0 99.4,106.9 110.3,102.5 121.2,121.2 132.1,119.5 143.0,106.9 153.9,104.9 164.8,118.8 175.7,123.3 186.6,105.4 197.5,101.3 208.4,99.2 219.3,104.2 230.2,110.2 241.1,119.6 252.0,114.0 262.9,99.5 273.8,118.8 284.7,112.9 295.6,103.1 306.5,95.2 317.5,97.1 328.4,91.1 339.3,95.2 350.2,103.7 361.1,110.7 372.0,105.4 382.9,124.4 393.8,120.7 404.7,125.8 415.6,131.1 426.5,117.6 437.4,117.0 448.3,105.9 459.2,105.2 470.1,101.9 481.0,87.2 491.9,89.0 502.8,100.2 513.7,103.5 524.6,106.2 535.5,108.0 546.4,112.7 557.3,108.2 568.2,111.0 579.1,113.3 590.0,115.3"/>
+  <circle cx="34.0" cy="82.0" r="4" fill="#0b2412"/><text x="42" y="74" font-family="Nanum Gothic, sans-serif" font-size="11" fill="#0b2412">47.0</text>
+  <circle cx="415.6" cy="131.1" r="4" fill="#b3261e"/><text x="374" y="144" font-family="Nanum Gothic, sans-serif" font-size="11" fill="#b3261e">11.0</text>
+  <circle cx="590.0" cy="115.3" r="4" fill="#0b2412"/><text x="562" y="105" font-family="Nanum Gothic, sans-serif" font-size="11" fill="#0b2412">22.6</text>
+</svg>
+<p>지수는 10월 6일 47.0(중립)에서 11월 24일 11.0까지 내려갔다가 12월 2일 43.2까지 올라왔고, 3일부터 다시 내려 16일 22.6이다. 빨간 띠가 극단적 공포 구간(25 아래)이다.</p>
+<div class="wide">
+<table>
+<thead><tr><th>지수를 이루는 지표 일곱 가지</th><th>점수</th><th>구간</th></tr></thead>
+<tbody>
+<tr><td>S&amp;P 500과 125일 평균의 차이</td><td class="n">2.6</td><td>극단적 공포</td></tr>
+<tr><td>52주 최고가 종목 수와 최저가 종목 수</td><td class="n">33.4</td><td>공포</td></tr>
+<tr><td>오른 종목 거래량과 내린 종목 거래량</td><td class="n">38.8</td><td>공포</td></tr>
+<tr><td>풋옵션과 콜옵션 거래 비율</td><td class="n">9.0</td><td>극단적 공포</td></tr>
+<tr><td>미국 주가 변동성 지수와 50일 평균</td><td class="n">50.0</td><td>중립</td></tr>
+<tr><td>높은 수익률 회사채와 투자등급 회사채 수익률 차이</td><td class="n">10.6</td><td>극단적 공포</td></tr>
+<tr><td>주식과 국채의 20일 수익률 차이</td><td class="n">13.4</td><td>극단적 공포</td></tr>
+</tbody>
+</table>
+</div>
+<p>15일과 비교해 오른 종목 거래량 항목이 43.8에서 38.8로, 풋옵션 항목이 12.6에서 9.0으로 내려갔고, 회사채 항목은 4.6에서 10.6으로, 주식과 국채 항목은 8.0에서 13.4로 올라갔다. 풋옵션은 주가가 내릴 때 돈을 버는 계약이라, 이 항목이 낮으면 하락에 대비하는 거래가 많다는 뜻이다.</p>
+<p class="note">참고 지표로만 쓰고 신호등 판정 근거로는 쓰지 않는다. 숫자는 CNN 공포 탐욕 지수 자료에서 받았다.</p>
+</section>
+
+<section class="card" data-gauge="mvrv">
+<h2>비트코인 MVRV Z-Score (12월 15일 확정 값과 16일 추정 값)</h2>
+<p><strong>무엇을 재는 숫자인가.</strong> 비트코인 시가총액이 "실현 시가총액"보다 얼마나 위에 있는지를 잰다. 실현 시가총액은 코인 하나하나를 마지막으로 다른 주소로 옮겨진 날의 가격으로 매겨 더한 값이다. 지금 코인을 들고 있는 사람 전체의 평균 매입가에 가깝다. MVRV는 시가총액을 실현 시가총액으로 나눈 값이고, MVRV Z-Score는 두 값의 차이를 시가총액이 지금까지 흔들린 폭(처음 기록부터 그날까지의 표준편차)으로 나눈 값이다.</p>
+<p class="note">계산: MVRV Z-Score = (시가총액 − 실현 시가총액) ÷ 시가총액의 표준편차(2010년 7월 18일부터 그날까지). MVRV = 시가총액 ÷ 실현 시가총액.</p>
+<div class="wide">
+<table>
+<thead><tr><th>날짜</th><th>Z-Score</th><th>MVRV</th></tr></thead>
+<tbody>
+<tr><td>12월 16일 (추정)</td><td class="n">약 −0.21</td><td class="n">약 0.871</td></tr>
+<tr><td>12월 15일</td><td class="n">−0.21</td><td class="n">0.875</td></tr>
+<tr><td>12월 14일</td><td class="n">−0.17</td><td class="n">0.899</td></tr>
+<tr><td>12월 13일</td><td class="n">−0.10</td><td class="n">0.937</td></tr>
+<tr><td>12월 12일</td><td class="n">−0.11</td><td class="n">0.934</td></tr>
+<tr><td>12월 11일</td><td class="n">−0.13</td><td class="n">0.919</td></tr>
+<tr><td>12월 10일</td><td class="n">−0.14</td><td class="n">0.916</td></tr>
+</tbody>
+</table>
+</div>
+<p>12월 16일 추정 값을 뺀 나머지는 코인메트릭스 무료 자료로 계산한 확정 값이다. 16일 추정 값은 비트코인 44,117.62달러(CNBC)에 15일 유통량과 15일 실현 시가총액을 넣어 계산했다. 16일 문서의 15일 추정 값(약 −0.21)과 확정 값(−0.21)이 같았다.</p>
+<p><strong>지금 상태.</strong> 12월 4일부터 15일까지 확정 값 열이틀 연속 0 아래다. 시가총액이 실현 시가총액보다 낮다는 뜻이고, 비트코인을 들고 있는 사람 전체가 평균으로 보면 손해를 보고 있다는 뜻이다.</p>
+<h3>2017년 이후 MVRV Z-Score (매달 1일 값과 12월 15일)</h3>
+<svg class="fgline" viewBox="0 0 600 180" role="img" aria-label="비트코인 MVRV Z-Score 2017년부터 2026년 12월 15일까지">
+  <rect x="40" y="138" width="550" height="12" fill="#13702f" opacity=".2"/>
+  <rect x="40" y="18" width="550" height="36" fill="#b3261e" opacity=".14"/>
+  <g stroke="#bcd9bf" stroke-width="1">
+    <line x1="40" y1="18" x2="590" y2="18"/><line x1="40" y1="54" x2="590" y2="54"/><line x1="40" y1="114" x2="590" y2="114"/><line x1="40" y1="138" x2="590" y2="138"/>
+  </g>
+  <g font-family="Nanum Gothic, sans-serif" font-size="11" fill="#3e5a45">
+    <text x="16" y="22">10</text><text x="22" y="58">7</text><text x="22" y="118">2</text><text x="22" y="142">0</text>
+    <text x="40" y="170">2017</text><text x="150" y="170">2019</text><text x="260" y="170">2021</text><text x="370" y="170">2023</text><text x="480" y="170">2025</text>
+  </g>
+  <polyline fill="none" stroke="#0b2412" stroke-width="2.2" stroke-linejoin="round" points="40.0,108.8 44.6,111.8 49.2,103.8 53.8,113.3 58.3,102.4 62.9,80.2 67.5,95.3 72.1,97.5 76.7,73.6 81.2,94.4 85.8,77.1 90.4,60.2 95.0,86.6 99.6,119.0 104.2,111.2 108.8,130.8 113.3,121.0 117.9,128.4 122.5,132.7 127.1,127.6 131.7,129.3 136.2,131.7 140.8,132.3 145.4,140.5 150.0,141.0 154.6,142.0 159.2,140.3 163.8,138.8 168.3,134.0 172.9,122.1 177.5,115.8 182.1,118.6 186.7,122.2 191.2,128.2 195.8,125.0 200.4,131.5 205.0,132.2 209.6,124.7 214.2,128.3 218.8,134.0 223.3,126.5 227.9,122.5 232.5,126.2 237.1,118.1 241.7,118.8 246.2,123.7 250.8,115.0 255.4,103.4 260.0,82.0 264.6,87.7 269.2,72.8 273.8,74.5 278.3,87.2 282.9,117.2 287.5,121.2 292.1,114.7 296.7,107.2 301.2,109.7 305.8,100.7 310.4,107.9 315.0,117.4 319.6,125.1 324.2,120.6 328.8,119.6 333.3,126.4 337.9,132.9 342.5,140.5 347.1,136.8 351.7,139.2 356.2,139.6 360.8,138.5 365.4,140.7 370.0,140.7 374.6,134.7 379.2,134.8 383.8,130.6 388.3,131.1 392.9,132.4 397.5,129.4 402.1,130.3 406.7,133.4 411.2,131.6 415.8,125.6 420.4,123.3 425.0,119.8 429.6,121.6 434.2,107.6 438.8,105.9 443.3,116.2 447.9,110.8 452.5,115.5 457.1,114.8 461.7,120.6 466.2,118.8 470.8,114.5 475.4,100.5 480.0,106.4 484.6,105.4 489.2,114.8 493.8,115.9 498.3,111.1 502.9,108.5 507.5,110.3 512.1,109.2 516.7,112.8 521.2,110.1 525.8,115.2 530.4,125.5 535.0,124.6 539.6,129.5 544.2,133.5 548.8,132.4 553.3,128.4 557.9,131.1 562.5,135.2 567.1,134.1 571.7,128.4 576.2,125.8 580.8,128.6 585.4,135.4 590.0,140.5"/>
+  <circle cx="590" cy="140.5" r="4" fill="#0b2412"/><text x="540" y="130" font-family="Nanum Gothic, sans-serif" font-size="11" fill="#0b2412">−0.21</text>
+</svg>
+<p>꺾은선은 매달 1일 값이고 마지막 점만 12월 15일 값이다. 그래서 하루 꼭대기 값(2017년 12월 7일 10.09, 2021년 2월 21일 7.15)은 선보다 높다. 위 빨간 띠는 7 위, 아래 초록 띠는 0 아래다.</p>
+<h3>수치별로 흔히 읽는 뜻 (업계 통용 해석, 공식 기준 아님)</h3>
+<div class="wide">
+<table class="stack">
+<thead><tr><th>구간</th><th>뜻</th><th>과거에 이 구간이었던 날 (코인메트릭스 자료로 계산)</th></tr></thead>
+<tbody>
+<tr><td>0 아래</td><td>시가총액이 실현 시가총액보다 낮다. 비트코인을 들고 있는 사람 전체가 평균으로 손해를 보고 있다. 과거에는 하락장 바닥 근처에서 나왔다</td><td>2018년 12월 15일 −0.49, 2020년 3월 12일 −0.20, 2022년 11월 9일 −0.36, 그리고 지금(12월 15일 −0.21)</td></tr>
+<tr><td>0~2</td><td>평균 매입가 근처에서 조금 위. 하락장 중간이나 상승 초기에 자주 있었다</td><td>12월 1일 0.22</td></tr>
+<tr><td>2~7</td><td>평균 매입가보다 크게 위. 상승장 한가운데</td><td>2024년 12월 16일 3.35, 2025년 10월 6일 2.53</td></tr>
+<tr><td>7 위</td><td>평균 매입가보다 아주 크게 위. 과거 큰 꼭대기 근처에서 나왔다</td><td>2017년 12월 7일 10.09, 2021년 2월 21일 7.15</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>한계.</strong> 꼭대기 값은 사이클마다 낮아졌다(2017년 10.09, 2021년 7.15, 2024년 3.35). 0 아래에 들어간 뒤 얼마나 머무는지도 매번 달랐다(2022~2023년에는 179일). 그래서 "0 아래면 바닥"처럼 날짜를 맞히는 데 쓰기 어렵다. 실현 시가총액은 거래소 안에서 주인이 바뀐 것은 세지 못하고, 계산하는 곳마다 소수 둘째 자리가 조금씩 다르다.</p>
+<p class="note">출처: 시가총액, MVRV, 유통량은 코인메트릭스 무료 자료에서 받아 위 식으로 계산했다. 대조 값은 비트코인데이터 무료 자료이고, 무료 자료는 최근 7일이 비어 있다. 비트코인은 IREN 판정과 직접 관계가 없고, 참고 지표로만 쓰고 신호등 판정 근거로는 쓰지 않는다.</p>
+</section>
+
+<section class="card" data-gauge="perps">
+<h2>주식 무기한 선물 (하이퍼리퀴드, 한국 시각 12월 17일 오전 8시 28분)</h2>
+<p>판정 근거로 쓰지 않는다. 2026년 7월 한국 대체거래소 이상 체결이 가격 자료로 들어가 SK하이닉스 무기한 선물이 19% 무너진 전례가 있다. 무기한 선물은 미국 장이 닫힌 뒤에도 거래돼, 미국 개장 전 가격을 미리 보여 준다.</p>
+<div class="wide">
+<table>
+<thead><tr><th>심볼</th><th>가격</th><th>직전 기록</th><th>남은 계약 수</th><th>직전 기록</th><th>펀딩비(1년 환산)</th><th>직전 기록 펀딩비</th></tr></thead>
+<tbody>
+<tr><td>xyz:SKHX</td><td class="n">915.07</td><td class="n">832.81</td><td class="n">195,333</td><td class="n">184,591</td><td class="n">+5.8%</td><td class="n">−332.8%</td></tr>
+<tr><td>xyz:SMSN</td><td class="n">134.07</td><td class="n">126.1</td><td class="n">273,826</td><td class="n">227,892</td><td class="n">−117.9%</td><td class="n">−139.3%</td></tr>
+<tr><td>xyz:RKLB</td><td class="n">53.615</td><td class="n">56.279</td><td class="n">39,971</td><td class="n">35,539</td><td class="n">+5.5%</td><td class="n">+5.5%</td></tr>
+<tr><td>xyz:IREN</td><td class="n">12.366</td><td class="n">11.775</td><td class="n">1,041,710</td><td class="n">853,334</td><td class="n">+5.5%</td><td class="n">+5.5%</td></tr>
+<tr><td>xyz:NVDA</td><td class="n">125.18</td><td class="n">119.09</td><td class="n">3,644,594</td><td class="n">3,500,101</td><td class="n">+19.8%</td><td class="n">+11.4%</td></tr>
+<tr><td>xyz:MU</td><td class="n">813.04</td><td class="n">746.61</td><td class="n">117,951</td><td class="n">185,371</td><td class="n">−1.5%</td><td class="n">+5.5%</td></tr>
+<tr><td>xyz:CRWV</td><td class="n">47.313</td><td class="n">41.019</td><td class="n">87,479</td><td class="n">89,781</td><td class="n">+5.5%</td><td class="n">+11.6%</td></tr>
+<tr><td>xyz:ANT</td><td class="n">132.8</td><td class="n">131.03</td><td class="n">4,098,316</td><td class="n">4,166,372</td><td class="n">−23.1%</td><td class="n">−28.3%</td></tr>
+<tr><td>xyz:ORCL</td><td class="n">112.6</td><td class="n">107.35</td><td class="n">95,566</td><td class="n">121,936</td><td class="n">+20.9%</td><td class="n">+5.5%</td></tr>
+</tbody>
+</table>
+</div>
+<p>"직전 기록"은 16일 문서(한국 시각 12월 16일 오전 8시 30분)에 적은 값이다. SK하이닉스 펀딩비가 −332.8%에서 +5.8%로 0 근처까지 돌아왔다. 하락에 건 계약이 몰려 있던 상태가 풀렸다는 뜻이다. 마이크론은 남은 계약 수가 18만5,371에서 11만7,951로 36% 줄었다. 실적 발표 전에 계약을 닫은 쪽이 많다는 뜻이다. IREN은 남은 계약 수가 85만에서 104만으로 22% 늘었다. 표의 펀딩비는 한 시간 비율을 1년으로 곱한 값이라 실제로 하루에 주고받는 금액은 훨씬 작고, 한 시점에 잰 값이라 몇 시간 뒤에 크게 달라질 수 있다.</p>
+</section>
+
+<section class="card" data-gauge="liquidation">
+<h2>빌린 돈으로 산 주식의 대량 매도가 끝났는지 보는 기준 네 가지 (12월 16일)</h2>
+<div class="wide">
+<table>
+<thead><tr><th>기준</th><th>16일 값</th><th>충족</th></tr></thead>
+<tbody>
+<tr><td>나쁜 소식에 덜 떨어짐</td><td>16일은 좋은 소식(마이크론과 애플 계약)에 반도체 지수 +5.99%로 크게 반응했다. 나쁜 소식이 나온 날이 아니라 이 기준으로 잴 수 없다</td><td>잴 수 없음</td></tr>
+<tr><td>미국 주가 변동성 지수가 내려옴</td><td>15일 25.40에서 16일 23.77로 내려옴. 아직 20 위</td><td>일부</td></tr>
+<tr><td>헤지펀드 빌린 돈 축소 자료</td><td>새 자료 없음. 지난 보도(11월 26일까지 한 주 순매수 전환, 순레버리지 42.3%) 그대로</td><td>충족 (지난 보도 기준)</td></tr>
+<tr><td>무기한 선물 펀딩비가 0 근처로</td><td>SK하이닉스 +5.8%, 삼성전자 −117.9%, 로켓랩 +5.5%, IREN +5.5%</td><td>일부 (삼성전자만 크게 0 아래)</td></tr>
+</tbody>
+</table>
+</div>
+<p>15일에는 충족 하나(지난 보도 기준), 일부 둘, 충족하지 못함 하나였다. 16일은 충족 하나, 일부 둘, 잴 수 없음 하나다. 변동성 지수가 내려오고 SK하이닉스 펀딩비가 0 근처로 돌아왔다.</p>
+</section>
+
+<section class="card" data-gauge="mer">
+<h2>📰 메르 블로그 새 글 (3편)</h2>
+<ul>
+<li>🔗 <a href="https://blog.naver.com/ranto28/224519716372">생산자물가(PPI)도 한번 뜯어보자</a> (12월 17일) — 11월 생산자물가에서 근원이 +0.4%로 예상(+0.2%)의 두 배였고, 기업이 쓰는 가공 중간재가 1년 전보다 14.1% 올랐으며 식품과 에너지를 뺀 중간재는 한 달에 0.9% 올랐다고 정리했다. 인쇄회로 조립품, 회로기판, 모듈과 모뎀 가격이 한 달에 31.2% 올랐고, 인공지능 데이터센터 장비 수요 때문이라고 봤다. 한 줄 코멘트: 기름값이 내려 전체 숫자는 낮았지만 근원은 예상의 두 배였다. 연준 조건 ②(물가)를 충족하지 못한다는 우리 판독과 같다. 블로거 분석이다.</li>
+<li>🔗 <a href="https://blog.naver.com/ranto28/224518970200">한국에 장단기 금리역전이 일어났다. 이유가 뭐고 영향은 어떨까?</a> (12월 17일) — 12월 11일 한국 국고채 2년 수익률이 10년보다 높아졌고, 3년과 10년의 차이도 9월 중순 0.509%포인트에서 12월 15일 0.057%포인트로 줄었다고 정리했다. 이유로 정부의 2년물 발행 증가, 연말 자금 사정, 인공지능과 반도체 호황이 생각만큼 오래가지 않을 수 있다는 걱정에 따른 장기 금리 하락을 들었다. 금융당국이 12월 10일 고가 주택 대출의 위험 가중치를 높이겠다고 발표해(2027년 1분기 적용) 은행주에 부담이라고 적었다. 한 줄 코멘트: 채권시장이 중앙은행보다 먼저 경기 변화를 읽는지는 내년 초에 더 분명해진다. SK하이닉스 판정 근거와 직접 겹치지는 않지만, 반도체 호황이 길지 않을 수 있다는 걱정이 채권 가격에 들어갔다는 해석이다. 블로거 분석이다.</li>
+<li>제목만 본 글: <a href="https://blog.naver.com/ranto28/224518402497">일본이 미국 핵무기 반입을 허용하려는 비밀</a> (12월 16일)</li>
+</ul>
+</section>
+
+<section class="card" data-gauge="mellery">
+<h2>📰 멜러리 블로그 새 글 (11편, 정독 5편)</h2>
+<ul>
+<li>🔗 <a href="https://blog.naver.com/mellery/224519697598">[26.12.17.(목)] 엔비디아 외상 판매와 마이클 버리의 콜옵션 — 10-Q로 확인한 AI 호재·악재 총정리 (김단테)</a> — 유튜버 김단테 영상을 정리하고 원문을 붙였다. 엔비디아 분기 보고서에 투자등급 고객에게 결제 기한을 90일에서 1년까지 늘려 줬다는 문장이 있고, 매출채권이 1월 말 385억 달러에서 10월 말 810억 달러로 늘었다고 적었다. 마이클 버리는 엔비디아 풋옵션을 정리하고 행사가격이 높은 장기 콜옵션을 샀으며 본인은 반등 대비라고 설명했다는 보도를 옮겼다. 16일 엔비디아 반등은 버리 공개와 중국 수출 소식이 겹친 날이라 어느 쪽 영향인지 나눌 수 없다고 썼다. 우리 문서는 이 날 반도체 상승의 큰 소식을 마이크론과 애플 계약으로 본다. 블로거 분석이다.</li>
+<li>🔗 <a href="https://blog.naver.com/mellery/224518191210">[핵심판] 로켓랩 이리듐 인수 승인·위성 160기 수주 — 한 달 사이 풀린 숙제 둘, 남은 숙제 둘</a> — 연방통신위원회 승인, 비아샛 위성 몸체 160개 5억9,100만 달러, 뉴트론 1단 돔 12월 3일 검사 통과, 일렉트론 102번째 발사(올해 23번째, 모두 성공)를 정리했다. 남은 것은 인수 마감 날짜와 1단 탱크 압력 시험, 첫 발사 날짜라고 적었다. 우리 🔴 근거(첫 발사 날짜)와 같다.</li>
+<li>🔗 <a href="https://blog.naver.com/mellery/224519704747">앤트로픽 CEO 60분 인터뷰 "AI에 속도 제한을" — 상장 한 달, 아모데이가 멈춤까지 말한 이유</a> — 다리오 아모데이가 CBS 60분 인터뷰(12월 13일 방송)에서 인공지능이 다음 인공지능을 만드는 과정에 법으로 속도 제한을 두자고 했고, 안전하게 만들 수 없으면 멈추는 것도 선택지라고 말했다고 정리했다. 인공지능이 암호의 수학적 약점을 드러냈고 정부에 알렸다는 발언도 옮겼다. 우리 체크포인트의 "약해진 암호" 항목과 닿는다. 블로거 분석이다.</li>
+<li>🔗 <a href="https://blog.naver.com/mellery/224518242926">AI 모델 성적표 어디서 보나 — Fable 5.2 65점·GPT-6.3 Astra 64점, 1점 차인데 비용은 4배</a> — 아티피셜 애널리시스 지능 지수에서 1위와 2위가 1점 차이인데 과제 하나 비용은 26.54달러와 6.13달러로 약 4.3배 차이라고 정리했다. 인공지능 칩 수요와 직접 연결된 숫자는 아니다.</li>
+<li>🔗 <a href="https://blog.naver.com/mellery/224518228685">[핵심판] 휴대폰 위성통신, 승부처는 주파수 — 스타링크·AST·아마존을 한 장에</a> — 스타링크 휴대폰용 위성 약 650개가 한 달 740만 대와 연결됐고(스페이스X 투자설명서, 2026년 3월 말), 회사들이 위성보다 주파수 사용권에 큰돈을 낸다고 정리했다. 로켓랩이 인수하는 이리듐의 주파수와 닿는 내용이다.</li>
+<li>제목만 본 글: <a href="https://blog.naver.com/mellery/224519688578">[2026.12.17 경제뉴스]</a>, <a href="https://blog.naver.com/mellery/224518216728">휴대폰이 위성에 바로 붙는다 — 스타링크 650기 vs AST, 아마존</a>, <a href="https://blog.naver.com/mellery/224518255270">[핵심판] AI 모델 성적표 읽는 법</a>, <a href="https://blog.naver.com/mellery/224518207524">[핵심판] 비트코인이 정말 무너질 수 있는 다섯 가지</a>, <a href="https://blog.naver.com/mellery/224518205931">비트코인 꼬리 리스크 총정리</a>, <a href="https://blog.naver.com/mellery/224518321519">[핵심판] 11월 저점 깬 S&amp;P 500</a></li>
+</ul>
+</section>
+
+<section class="card" data-gauge="checkpoints">
+<h2>다음 체크포인트</h2>
+<p>직전 문서는 <a href="2026-12-16-kospi-5010.html">2026-12-16 코스피 장중 4,899.99, 마감 5,010.04</a>.</p>
+<ul class="cps">
+<li data-checkpoint><input type="checkbox" checked disabled> SK하이닉스와 삼성전자 무기한 선물 펀딩비가 0 쪽으로 돌아오는지 — 결과: SK하이닉스 −332.8%에서 +5.8%로 돌아왔다. 삼성전자는 −117.9%로 아직 크게 0 아래 (완료, 삼성전자는 아래 새 항목으로)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 텍사스 전력망 심사 사업자별 통보 — 17일 아침까지 IREN 스위트워터 결과 발표 없음. 18일 새벽 공공전력위원회 회의 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 SK하이닉스 자사주 매입 종료 — 16~17일 중 종료 예정(헤럴드경제 보도). 매입을 끝냈다는 회사 공시와 사들인 주식 처리, 끝난 뒤 외국인 매매 (이월, 수정)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 한국 외국인 매매 — 16일 유가증권시장 9,413억원 순매도, 아홉 거래일 연속(합계 약 11조4,923억원, 이 문서에서 더한 값) (이월, 수정)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 미국 상장 한국 주식 상장지수펀드(EWY) 분배금 — 주당 16.08달러, 18일 지급. 지급 뒤 외국인 매매가 바뀌는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 로켓랩 이리듐 인수 마감 — 17일쯤(회사 발표). 마감 공시와 늘어나는 주식 수 (이월, 수정)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 마이크론 실적 — 한국 시각 18일 아침. 총이익률 안내 86.25%가 가장 낮은 값이라는 회사 설명이 맞는지, 장기 공급 계약(애플 85억 달러 포함), 낸드 가격 (이월, 수정)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 미국과 중국 칩 "협력" — 중국 정부 발표에 칩 종류가 없다. 미국 정부 발표와 실제 수출 허가로 이어지는지 (신규)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 엔비디아 결제 기한과 매출채권 810억 달러 — 분기 보고서 원문 확인(멜러리 정리) (신규)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 삼성전자 무기한 선물 펀딩비 −117.9% — 0 쪽으로 돌아오는지 (신규)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 엔비디아 중국 출하 멈춤 — 이유, 기간, 회사 발표(로이터 익명 소식통 보도) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 IREN 남은 60억 달러 조달 — 방식과 금리. JP모건 자료를 옮긴 기사 기준 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 브로드컴 발언 — 큰 고객 다섯 곳이 인공지능 수요의 약 80%, 칩 임대 회사 수요는 따로 예측하지 않음. 다른 칩 회사가 같은 말을 하는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 엔스케일 자금 조달 — 아이오닉 디지털 합병 협의 끝남(로이터). 2월 해지 가능성(신문 보도). 앤트로픽이 다른 회사로 옮기는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 데이터센터 회사 자금 조달 — 코어위브 43억 달러 투자등급 대출 완료. 같은 조건을 다른 회사도 받는지. 네비우스 목표 주가 인하(베어드, 2027년 자금 조달 걱정) (이월, 수정)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 오라클 남은 계약에서 뺀 금액과 공급사 외상 157억 달러 — 분기 보고서 공개. 새 계약 420억 달러가 2월 말 남은 계약에 들어가는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 엔비디아 데이터센터 보증 1,180억 달러 — 오하이오 1,050억 달러. 보증이 늘어나는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 미국 1월 금리 결정 — 1월 27일(미국 시각). 1월 인상 가능성 약 83%(멜러리 시황, 출처 확인 못함), 71.2%(11일 보도) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 미국 11월 개인소비지출 물가 — 23일(미국 시각, 멜러리 정리). 생산자물가 근원이 옮겨 가는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 12월 회의록 — 12월 30일(미국 시각) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 뉴욕 연방준비은행 단기 국채 매입 — 12월 14일부터 1월 14일까지 100억 달러. 단기 자금 금리가 내려오는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 일본은행 금리 결정 — 12월 18일 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 브렌트유 — 16일 86.50달러(+4.00%), 오른 이유를 다룬 기사 찾지 못함 (신규)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 한국 국고채 장단기 금리 역전 — 12월 11일 2년이 10년보다 높아짐. 3년과 10년도 역전되는지(메르 정리) (신규)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 SK하이닉스 일본 미야기현 후공정 공장 — 니혼게이자이 보도, SK "확정된 바 없다". 회사 발표로 확인 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 엔비디아 내부 통제 결함 뒤처리 — 증권거래위원회, 법무부, 상무부와 여러 주의 조사 결과 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 한국 12월 1~20일 수출 (12월 21일 관세청)과 12월 수출 (1월 1일) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 메모리 가격이 가장 높은 값에 닿는 때 — 11월 D램 계약 가격 상승 폭 +1.8%, 낸드 계약 가격 첫 하락(멜러리 정리) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 솔리다임 뉴욕 공장 철회와 다롄 공장 장비 허가 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 블룸버그 인텔리전스 데이터센터 회사 설비투자 전망 −40% — 다른 기관이 따라 줄이는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 인공지능 칩 임대 가격 — 여러 해 계약 20% 넘게 하락(디인포메이션 보도를 옮긴 기사, 원문 미확인) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 인공지능 칩 담보 대출 2,000억 달러 넘음(신문 기사를 옮긴 블로그, 원문 미확인) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 앤트로픽 매각 제한 해제 — 15일부터 최대 3억300만 주(멜러리가 옮긴 신문 기사, 원문 미확인). 풀리는 주식이 칩 임대 업종 주가에 번지는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 오픈AI 매출과 자금 조달 — 200억 달러 투자 유치를 채우는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 미국 국가안보국의 인공지능 암호 연구 제한 — 정식 규칙이 되는지 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 앤트로픽과 오픈AI가 말한 "약해진 암호"의 정체와 구글 양자 논문 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 미국 10년 국채 수익률 — 16일 4.903% (이월, 수정)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 미국 나랏빚 한도 — 여유 약 4천억 달러(멜러리 정리, 원래 자료 미확인) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 비트코인 MVRV Z-Score — 12월 4~15일 확정 값 열이틀 연속 0 아래(15일 −0.21, 16일 추정 −0.21). 0 위로 돌아오는지 (이월, 수정)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 비트코인 움직임이 IREN에 번지는지 — 16일 비트코인 −2.78%, IREN +3.80%로 이틀째 반대 방향 (이월, 수정)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 러트닉 상무장관 상원 은행위원회 비공개 증언 (12월 17일, 신문 보도) (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 🔴 델 인공지능 서버 주문과 아직 보내지 않은 물량 — 델 보도자료 원문 확인 (이월)</li>
+<li data-checkpoint><input type="checkbox" disabled> 삼성전자 모덱서스 인수 — 145억 달러, 주주 승인과 규제 승인 (이월)</li>
+</ul>
+</section>
+
+<section class="card" data-gauge="sources" data-sources>
+<h2>출처</h2>
+<h3>마이크론, 애플, 반도체</h3>
+<ul class="src">
+<li><a href="https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html">CNBC: Apple announces $8.5 billion deal with Micron for memory</a></li>
+<li><a href="https://www.investing.com/news/stock-market-news/micron-apple-sign-85-billion-deal-for-usmade-memory-chips-5090289">인베스팅닷컴(로이터 기사): Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner">블룸버그: China Says Trump Vowed to 'Cooperate' on Chips at Xi Dinner</a></li>
+<li><a href="https://en.sedaily.com/world/2026/12/17/chip-stocks-rebound-on-micron-apple-deal-china-hopes-nasdaq">서울경제: Chip Stocks Rebound on Micron-Apple Deal, China Hopes; Nasdaq Jumps</a></li>
+</ul>
+<h3>서울과 SK하이닉스</h3>
+<ul class="src">
+<li><a href="https://biz.heraldcorp.com/article/10971588">헤럴드경제: 코스피, 장 초반 4900선 붕괴 딛고 5030선 마감…삼전·하이닉스 반등</a></li>
+<li><a href="https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650281.html">뉴데일리: '외인 1조 팔자'에도 코스피 5000선 상승반전</a></li>
+<li><a href="https://www.g-enews.com/article/Economy/2026/12/20261216154334907923c501012_1">글로벌이코노믹: 코스피, 낙폭 줄여 강보합 마감…기타법인 매수에 5000선 사수</a></li>
+<li><a href="https://m.stock.naver.com/domestic/stock/000660/total">네이버 증권 SK하이닉스</a> (한국거래소 종가와 일별 외국인 매매)</li>
+</ul>
+<h3>로켓랩</h3>
+<ul class="src">
+<li><a href="https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002424/g086076_ex99-1.htm">로켓랩 8-K 보도자료: 연방통신위원회 이리듐 인수 승인 (증권거래위원회, 12월 15일)</a></li>
+<li><a href="https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-fully-funds-iridium-acquisition-including-completion">로켓랩: Rocket Lab Fully Funds Iridium Acquisition, Including Completion of $1.94 Billion ATM</a></li>
+<li><a href="https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/">비아 새틀라이트: Rocket Lab Set to Close Iridium Acquisition With FCC Approval</a></li>
+<li><a href="https://unusualwhales.com/news/rocket-lab-stock-falls-fcc-clears-iridium-deal-2026-12-16">언유주얼 웨일스: Rocket Lab stock falls as FCC clears Iridium deal</a></li>
+<li><a href="https://cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html">CNBC: Stocks making the biggest moves Wednesday</a></li>
+<li><a href="https://247wallst.com/investing/2026/12/16/rocket-labs-8-billion-iridium-deal-clears-its-final-regulatory-hurdle/">24/7 월스트리트: Rocket Lab's $8 Billion Iridium Deal Clears Its Final Regulatory Hurdle</a></li>
+</ul>
+<h3>IREN과 칩 임대 업종</h3>
+<ul class="src">
+<li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001878848&amp;type=&amp;dateb=&amp;owner=include&amp;count=40">증권거래위원회 IREN 공시 목록</a></li>
+<li><a href="https://247wallst.com/investing/2026/12/16/nebius-jumps-9-despite-baird-downgrading-the-ai-cloud-stock-and-cutting-its-price-target-to-110-from-200-over-2027-funding-worries-2">24/7 월스트리트: Nebius Jumps 9% Despite Baird Downgrading the AI Cloud Stock</a></li>
+<li><a href="https://benzinga.com/markets/tech/26/12/64215929/what-is-going-on-with-iren-stock-on-wednesday-2">벤징가: What Is Going On With IREN Stock On Wednesday?</a> (본문은 읽지 못했다)</li>
+</ul>
+<h3>연준</h3>
+<ul class="src">
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">연방준비제도 성명 (2026년 12월 9일)</a></li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">연방준비제도 위원 전망표 (2026년 12월 9일)</a></li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20260916.htm">연방준비제도 위원 전망표 (2026년 9월 16일)</a></li>
+<li><a href="https://www.gate.com/news/detail/fed-rate-hike-odds-jump-to-712-for-january-2027-cme-fedwatch-shows-26203860">게이트: Fed Rate Hike Odds Jump to 71.2% for January 2027</a></li>
+</ul>
+<h3>시세</h3>
+<ul class="src">
+<li><a href="https://www.cnbc.com/quotes/IREN">CNBC 시세</a> (16일 미국 종가, 지수, 국채, 원유, 비트코인, 환율)</li>
+<li><a href="https://app.hyperliquid.xyz/trade/xyz:SKHX">하이퍼리퀴드 무기한 선물</a> (한국 시각 12월 17일 오전 8시 28분 조회)</li>
+<li><a href="https://edition.cnn.com/markets/fear-and-greed">CNN 공포 탐욕 지수</a></li>
+<li><a href="https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&amp;metrics=CapMVRVCur,CapMrktCurUSD,SplyCur&amp;frequency=1d&amp;page_size=10&amp;paging_from=end">코인메트릭스 무료 자료: 비트코인 MVRV, 시가총액, 유통량</a></li>
+<li><a href="https://bitcoin-data.com/v1/mvrv-zscore/last">비트코인데이터: MVRV Z-Score 공개 값 (대조용, 최근 7일 빠짐)</a></li>
+</ul>
+<h3>블로그 (블로거 분석, 판정 근거로 쓰지 않음)</h3>
+<ul class="src">
+<li><a href="https://blog.naver.com/ranto28/224519716372">메르: 생산자물가(PPI)도 한번 뜯어보자</a></li>
+<li><a href="https://blog.naver.com/ranto28/224518970200">메르: 한국에 장단기 금리역전이 일어났다</a></li>
+<li><a href="https://blog.naver.com/mellery/224519697598">멜러리: 엔비디아 외상 판매와 마이클 버리의 콜옵션 (김단테)</a></li>
+<li><a href="https://blog.naver.com/mellery/224518191210">멜러리: [핵심판] 로켓랩 이리듐 인수 승인·위성 160기 수주</a></li>
+<li><a href="https://blog.naver.com/mellery/224519704747">멜러리: 앤트로픽 CEO 60분 인터뷰</a></li>
+<li><a href="https://blog.naver.com/mellery/224518242926">멜러리: AI 모델 성적표 어디서 보나</a></li>
+<li><a href="https://blog.naver.com/mellery/224518228685">멜러리: [핵심판] 휴대폰 위성통신, 승부처는 주파수</a></li>
+</ul>
+</section>
+</div>
+
+<footer data-omit>2026년 12월 17일 포트폴리오 관측 기록. 참고용이며 매매 권유가 아니다.</footer>
+</div>
+</body>
+</html>
